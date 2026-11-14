@@ -189,12 +189,19 @@ DS_S4_BODY = L(
 
 DS_S5_HEAD = L('5. Cookies', '5. Cookies', '5. Çerezler')
 DS_S5_BODY = L(
-    'Diese Website verwendet, sofern eingesetzt, nur technisch notwendige Cookies, die für den Betrieb der Website erforderlich sind. Sofern zusätzliche Cookies (z. B. für Statistik oder Marketing) eingesetzt werden, geschieht dies nur nach Ihrer ausdrücklichen Einwilligung über ein Cookie-Consent-Tool.',
-    'If used at all, this website only uses technically necessary cookies required for its operation. Should additional cookies (e.g. for statistics or marketing) be used, this only happens with your express consent via a cookie consent tool.',
-    'Bu web sitesi, kullanılıyorsa, yalnızca web sitesinin çalışması için gerekli olan teknik olarak gerekli çerezleri kullanır. Ek çerezler (örneğin istatistik veya pazarlama için) kullanılacaksa, bu yalnızca bir çerez onay aracı üzerinden açık onayınızla gerçekleşir.',
+    'Diese Website verwendet technisch notwendige Speicherfunktionen (z. B. Ihre Spracheinstellung und Ihre Cookie-Auswahl im lokalen Speicher Ihres Browsers). Weitere Cookies, insbesondere für die Webanalyse (siehe Ziffer 6), werden nur nach Ihrer ausdrücklichen Einwilligung über unser Cookie-Banner gesetzt. Ihre Auswahl können Sie jederzeit über den Link „Cookie-Einstellungen“ im Seitenfuß ändern.',
+    'This website uses technically necessary storage (e.g. your language setting and your cookie choice, kept in your browser\'s local storage). Further cookies, in particular for web analytics (see section 6), are only set with your express consent via our cookie banner. You can change your choice at any time via the "Cookie settings" link in the footer.',
+    'Bu web sitesi teknik olarak gerekli saklama işlevlerini kullanır (ör. dil ayarınız ve çerez seçiminiz, tarayıcınızın yerel depolamasında). Web analizi (bkz. madde 6) başta olmak üzere diğer çerezler yalnızca çerez bannerımız üzerinden vereceğiniz açık onayla yerleştirilir. Seçiminizi dilediğiniz zaman alt bilgideki "Çerez ayarları" bağlantısından değiştirebilirsiniz.',
 )
 
-DS_S6_HEAD = L('6. Ihre Rechte', '6. Your Rights', '6. Haklarınız')
+DS_S6A_HEAD = L('6. Webanalyse mit Microsoft Clarity', '6. Web Analytics with Microsoft Clarity', '6. Microsoft Clarity ile Web Analizi')
+DS_S6A_BODY = L(
+    'Mit Ihrer Einwilligung nutzen wir Microsoft Clarity, einen Analysedienst der Microsoft Ireland Operations Limited (One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland). Clarity erfasst Informationen zur Nutzung dieser Website, z. B. Klicks, Mausbewegungen, Scrolltiefe, besuchte Seiten, Gerätetyp, Browser, ungefährer Standort und Referrer, und stellt sie als Heatmaps und Sitzungsaufzeichnungen dar. Hierzu werden Cookies bzw. ähnliche Technologien auf Ihrem Endgerät gespeichert. Eingaben in Formularfelder werden maskiert. Die Daten werden zur Verbesserung unseres Angebots ausgewertet und können an Microsoft-Server außerhalb der EU, auch in die USA, übermittelt werden. Rechtsgrundlage sind Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft über „Cookie-Einstellungen“ im Seitenfuß widerrufen. Weitere Informationen: https://privacy.microsoft.com/de-de/privacystatement.',
+    'With your consent, we use Microsoft Clarity, an analytics service provided by Microsoft Ireland Operations Limited (One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Ireland). Clarity collects information about how this website is used, e.g. clicks, mouse movements, scroll depth, pages visited, device type, browser, approximate location and referrer, and presents it as heatmaps and session recordings. For this, cookies or similar technologies are stored on your device. Input in form fields is masked. The data is evaluated to improve our offering and may be transferred to Microsoft servers outside the EU, including the USA. The legal basis is Art. 6(1)(a) GDPR and Section 25(1) TDDDG. You can withdraw your consent at any time with effect for the future via "Cookie settings" in the footer. More information: https://privacy.microsoft.com/en-us/privacystatement.',
+    'Onayınızla, Microsoft Ireland Operations Limited (One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, İrlanda) tarafından sunulan analiz hizmeti Microsoft Clarity\'yi kullanırız. Clarity, bu web sitesinin kullanımına ilişkin bilgileri (ör. tıklamalar, fare hareketleri, kaydırma derinliği, ziyaret edilen sayfalar, cihaz türü, tarayıcı, yaklaşık konum ve yönlendiren site) toplar ve ısı haritaları ile oturum kayıtları olarak sunar. Bunun için cihazınızda çerezler veya benzer teknolojiler saklanır. Form alanlarına girilen veriler maskelenir. Veriler hizmetimizi geliştirmek için değerlendirilir ve AB dışındaki, ABD dahil Microsoft sunucularına aktarılabilir. Yasal dayanak GDPR Madde 6(1)(a) ve TDDDG Madde 25(1)\'dir. Onayınızı, alt bilgideki "Çerez ayarları" üzerinden dilediğiniz zaman geleceğe yönelik geri çekebilirsiniz. Daha fazla bilgi: https://privacy.microsoft.com/tr-tr/privacystatement.',
+)
+
+DS_S6_HEAD = L('7. Ihre Rechte', '7. Your Rights', '7. Haklarınız')
 DS_S6_INTRO = L('Ihnen stehen als Betroffener folgende Rechte zu:', 'As a data subject, you have the following rights:', 'Veri sahibi olarak aşağıdaki haklara sahipsiniz:')
 DS_S6_RIGHTS = [
     L('Recht auf Auskunft (Art. 15 DSGVO)', 'Right to access (Art. 15 GDPR)', 'Erişim hakkı (GDPR Madde 15)'),
@@ -206,7 +213,7 @@ DS_S6_RIGHTS = [
     L('Recht auf Beschwerde bei einer Aufsichtsbehörde (Art. 77 DSGVO)', 'Right to lodge a complaint with a supervisory authority (Art. 77 GDPR)', 'Bir denetim makamına şikayette bulunma hakkı (GDPR Madde 77)'),
 ]
 
-DS_S7_HEAD = L('7. Speicherdauer', '7. Storage Period', '7. Saklama Süresi')
+DS_S7_HEAD = L('8. Speicherdauer', '8. Storage Period', '8. Saklama Süresi')
 DS_S7_BODY = L(
     'Personenbezogene Daten werden nur so lange gespeichert, wie dies für den jeweiligen Zweck erforderlich ist, oder solange gesetzliche Aufbewahrungsfristen bestehen.',
     'Personal data is only stored for as long as necessary for the respective purpose, or for as long as statutory retention periods apply.',
@@ -233,6 +240,7 @@ def render_datenschutz():
         _section(DS_S3_HEAD, _p(DS_S3_BODY)),
         _section(DS_S4_HEAD, _p(DS_S4_BODY)),
         _section(DS_S5_HEAD, _p(DS_S5_BODY)),
+        _section(DS_S6A_HEAD, _p(DS_S6A_BODY)),
         _section(DS_S6_HEAD, s6_body),
         _section(DS_S7_HEAD, _p(DS_S7_BODY)),
     ]

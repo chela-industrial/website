@@ -138,6 +138,80 @@ LANG_SCRIPT = """
     </script>
 """
 
+
+# ------------------------------------------------------------ CONSENT + CLARITY
+# Microsoft Clarity (session recordings / heatmaps) is loaded ONLY after a
+# visitor clicks "Accept" in the banner below. Choice is stored in the
+# browser (localStorage 'chela-consent') and can be changed via the footer link.
+CLARITY_ID = 'zdpixja2eg'
+
+CONSENT_TEXT = L(
+    'Wir möchten mit Microsoft Clarity auswerten, wie unsere Website genutzt wird, um sie zu verbessern. Dabei werden Cookies gesetzt und Nutzungsdaten an Microsoft übertragen. Das geschieht nur mit Ihrer Einwilligung, die Sie jederzeit widerrufen können.',
+    'We would like to use Microsoft Clarity to analyse how our website is used so we can improve it. This sets cookies and transfers usage data to Microsoft. This only happens with your consent, which you can withdraw at any time.',
+    'Web sitemizi geliştirmek için nasıl kullanıldığını Microsoft Clarity ile analiz etmek istiyoruz. Bu işlem çerez yerleştirir ve kullanım verilerini Microsoft\'a aktarır. Yalnızca onayınızla gerçekleşir; onayı istediğiniz zaman geri çekebilirsiniz.',
+)
+CONSENT_ACCEPT = L('Akzeptieren', 'Accept', 'Kabul et')
+CONSENT_DECLINE = L('Ablehnen', 'Decline', 'Reddet')
+CONSENT_MORE = L('Datenschutzerklärung', 'Privacy Policy', 'Gizlilik Politikası')
+FOOTER_COOKIE_LABEL = L('Cookie-Einstellungen', 'Cookie settings', 'Çerez ayarları')
+
+CONSENT_STYLE = """
+        #consent-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 720px; margin: 0 auto; background: #101820; color: #e2e3e5; border: 1px solid rgba(255,255,255,.15); border-radius: 10px; padding: 18px 20px; box-shadow: 0 12px 40px rgba(0,0,0,.35); font: 14px/1.5 'IBM Plex Sans', system-ui, sans-serif; }
+        #consent-banner[hidden] { display: none; }
+        #consent-banner p { margin: 0 0 14px; }
+        #consent-banner a { color: #fff; text-decoration: underline; }
+        #consent-banner .cb-row { display: flex; gap: 10px; flex-wrap: wrap; }
+        #consent-banner button { flex: 1 1 140px; padding: 10px 16px; border-radius: 6px; border: 1px solid #fff; background: transparent; color: #fff; font: 600 14px 'IBM Plex Sans', system-ui, sans-serif; cursor: pointer; }
+        #consent-banner button:hover { background: rgba(255,255,255,.12); }
+"""
+
+CONSENT_SCRIPT = """
+    <script>
+        (function () {
+            var KEY = 'chela-consent', ID = '__CLARITY_ID__';
+            function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+            function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+            function show(on) { var b = document.getElementById('consent-banner'); if (b) b.hidden = !on; }
+            function load() {
+                if (window.__clarityLoaded) return;
+                window.__clarityLoaded = true;
+                (function (c, l, a, r, i, t, y) {
+                    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+                    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+                    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+                })(window, document, 'clarity', 'script', ID);
+                window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+            }
+            window.chelaConsent = function (v) {
+                var prev = get();
+                set(v);
+                show(false);
+                if (v === 'granted') { load(); }
+                else if (prev === 'granted') {
+                    try { if (window.clarity) window.clarity('consent', false); } catch (e) {}
+                    location.reload();
+                }
+            };
+            window.chelaConsentOpen = function () { show(true); };
+            var s = get();
+            if (s === 'granted') { load(); } else if (s !== 'denied') { show(true); }
+        })();
+    </script>
+""".replace('__CLARITY_ID__', CLARITY_ID)
+
+
+def consent_html():
+    return (
+        '<div id="consent-banner" role="dialog" aria-live="polite" aria-label="Cookie" hidden>'
+        '<p>' + lang_nodes(CONSENT_TEXT, tag='span', display='block') + ' '
+        '<a href="/datenschutz">' + lang_nodes(CONSENT_MORE) + '</a></p>'
+        '<div class="cb-row">'
+        '<button type="button" onclick="chelaConsent(\'denied\')">' + lang_nodes(CONSENT_DECLINE) + '</button>'
+        '<button type="button" onclick="chelaConsent(\'granted\')">' + lang_nodes(CONSENT_ACCEPT) + '</button>'
+        '</div></div>'
+    )
+
+
 FONT_LINK = '<link rel="preconnect" href="https://fonts.googleapis.com">\n' \
     '    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' \
     '    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">'
@@ -387,6 +461,7 @@ def footer_html():
                 <div class="flex gap-6">
                     <a href="/impressum" class="text-xs text-[{SLATE_400}] hover:text-white">{lang_nodes(FOOTER_IMPRESSUM_LABEL)}</a>
                     <a href="/datenschutz" class="text-xs text-[{SLATE_400}] hover:text-white">{lang_nodes(FOOTER_PRIVACY_LABEL)}</a>
+                    <button type="button" onclick="chelaConsentOpen()" class="text-xs text-[{SLATE_400}] hover:text-white">{lang_nodes(FOOTER_COOKIE_LABEL)}</button>
                 </div>
             </div>
         </div>
@@ -456,6 +531,7 @@ def page_html(active_nav, title, description, canonical_path, body_html, extra_h
     <style>
 {LANG_STYLE}
 {BASE_FONT_STYLE}
+{CONSENT_STYLE}
     </style>
     {extra_head}
 </head>
@@ -463,7 +539,9 @@ def page_html(active_nav, title, description, canonical_path, body_html, extra_h
 {nav_html(active_nav)}
 {body_html}
 {footer_html()}
+{consent_html()}
 {LANG_SCRIPT}
+{CONSENT_SCRIPT}
 </body>
 </html>
 '''
