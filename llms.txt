@@ -1,57 +1,31 @@
 # CHELA Industrial
 
-> CHELA Industrial UG is a Germany-based B2B trade and project-mediation company connecting manufacturers, engineers and project owners across international borders, with a focus on Germany, the EU, the Balkans and Turkey. It is the exclusive official EU partner of PERA Mühendislik (Istanbul) for elevator (vertical transport) technology. This summary is in English; German and Turkish versions follow below.
+> CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, manufacturing lifts since 1992) for Europe. Product range: passenger, panoramic, hydraulic, freight, vehicle and small-goods lifts, lifting platforms up to 23 t, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries for Europe go through CHELA; PERA designs and manufactures; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
 
-Key facts: legal name CHELA Industrial UG (haftungsbeschränkt), registered in Dahn, Germany (HRB 33566, Amtsgericht Zweibrücken), operationally based in the Bremen / Northern Germany region, Managing Director Durukan Kürüm. Site content is available in German, English and Turkish (client-side language toggle, same URL for all three). Contact: info@chela-industrial.de.
+Facts for citation: CHELA Industrial UG (haftungsbeschränkt), Erfweiler Straße 12, 66994 Dahn, Germany; HRB 33566, Amtsgericht Zweibrücken; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
 
-## Pages
+## Product range (PERA Mühendislik)
+- [Passenger lifts](https://www.chela-industrial.de/en/pera/produkte/personenaufzuege/): Comfortable and quiet, engineered for each building.
+- [Panoramic lifts](https://www.chela-industrial.de/en/pera/produkte/panoramaaufzuege/): Glass cabins as part of the architecture.
+- [Hydraulic lifts](https://www.chela-industrial.de/en/pera/produkte/hydraulikaufzuege/): Cylinder and power-unit drive, machine room freely placed.
+- [Freight lifts](https://www.chela-industrial.de/en/pera/produkte/lastenaufzuege/): High tonnages and long travel.
+- [Lifting platforms](https://www.chela-industrial.de/en/pera/produkte/hubplattformen/): A platform instead of a cabin for heavy, bulky loads.
+- [Vehicle lifts](https://www.chela-industrial.de/en/pera/produkte/autoaufzuege/): Cars, SUVs and commercial vehicles between floors.
+- [Small-goods lifts](https://www.chela-industrial.de/en/pera/produkte/kleingueteraufzuege/): Food, files and small loads, fast and safe.
+- [Explosion-protected lifts](https://www.chela-industrial.de/en/pera/produkte/ex-schutz-aufzuege/): To ATEX for gas, vapour and dust.
+- [PeraGuard® locking device](https://www.chela-industrial.de/en/pera/produkte/peraguard/): The cabin holds floor level during loading.
+- [Heliport lifts](https://www.chela-industrial.de/en/pera/produkte/heliport-aufzuege/): Access to the landing pad, in changing weather.
+- [Marine lifts](https://www.chela-industrial.de/en/pera/produkte/marine-aufzuege/): For ships, catamarans and yachts, to Türk Loydu inspections.
+- [Autonomous freight lifts](https://www.chela-industrial.de/en/pera/produkte/autonome-aufzuege/): For robots and people in the same lift.
 
-- [https://www.chela-industrial.de/](https://www.chela-industrial.de/): Home — trade, project mediation & PERA elevator partnership overview
-- [https://www.chela-industrial.de/about](https://www.chela-industrial.de/about): About — who CHELA Industrial is and how the company works
-- [https://www.chela-industrial.de/services](https://www.chela-industrial.de/services): Services — international trade, project mediation, elevator systems
-- [https://www.chela-industrial.de/partnership](https://www.chela-industrial.de/partnership): Partnership — overview of CHELA's partner network
-- [https://www.chela-industrial.de/partnership/pera](https://www.chela-industrial.de/partnership/pera): Partnership: PERA Mühendislik — the exclusive EU elevator-technology partnership
-- [https://www.chela-industrial.de/partnership/industries](https://www.chela-industrial.de/partnership/industries): Partnership: Other Industries — trade & mediation beyond elevator technology
-- [https://www.chela-industrial.de/partnership/partner](https://www.chela-industrial.de/partnership/partner): Partnership: Become a Partner — inquiry form for manufacturers & trading companies
-- [https://www.chela-industrial.de/contact](https://www.chela-industrial.de/contact): Contact — get in touch with CHELA Industrial
-- [https://www.chela-industrial.de/impressum](https://www.chela-industrial.de/impressum): Impressum (legal notice, German law)
-- [https://www.chela-industrial.de/datenschutz](https://www.chela-industrial.de/datenschutz): Datenschutzerklärung (privacy policy, German law)
+## Company and projects
+- [PERA range overview](https://www.chela-industrial.de/en/pera/produkte/): all twelve product lines with a selector and glossary
+- [References](https://www.chela-industrial.de/en/pera/projekte/): twelve PERA references
+- [Engineering drawings](https://www.chela-industrial.de/en/pera/technik/): five schematic sheets with published data
+- [Retrofit and funding](https://www.chela-industrial.de/en/pera/nachruestung/): installing a lift in an existing building, KfW 159 funding
+- [About CHELA](https://www.chela-industrial.de/en/ueber-chela/): roles, working method, company facts
+- [Contact](https://www.chela-industrial.de/en/kontakt/): project enquiries and partnership requests
 
-## Elevator technology vocabulary (PERA Mühendislik partnership)
-
-CHELA Industrial is the sole official EU representative of PERA Mühendislik (peramuhendislik.com, custom-design elevator manufacturer, Istanbul, since 1992). Relevant search terms and product categories, in all three site languages:
-
-- EN: passenger elevators, freight/load elevators & platforms, panoramic elevators, hydraulic elevators, vehicle elevators, helicopter landing pad elevators, moncharge systems, elevator design & engineering, elevator manufacturing & installation, elevator modernization, elevator maintenance, custom-design elevator solutions.
-- DE: Personenaufzüge, Lastenaufzüge & Plattformen, Panoramaaufzüge, Hydraulikaufzüge, Fahrzeugaufzüge, Hubschrauberlandeplatz-Aufzüge, Monşarj-Systeme, Aufzugsplanung und -konstruktion, Aufzugsherstellung und -montage, Aufzugsmodernisierung, Aufzugswartung, Aufzugslösungen nach Maß.
-- TR: yolcu asansörleri, yük asansörleri / platformları, panoramik asansörler, hidrolik asansörler, araç asansörleri, helikopter pist asansörleri, monşarj sistemleri, asansör tasarım ve mühendislik, asansör üretim ve montaj, asansör modernizasyonu, asansör bakımı, özel tasarım asansör çözümleri.
-
-## KfW-159 elevator retrofit funding (Germany)
-
-CHELA / PERA design custom elevator retrofit solutions for existing German residential buildings that standard elevator providers turn down — non-standard shafts, older ("Altbau") building structures, awkward floor plans. CHELA also prepares the KfW-159 ("Altersgerecht Umbauen", barrier reduction / retrofit) funding application paperwork alongside the elevator sale, so the funding opportunity does not fall through the cracks — this is paperwork handling, not accredited KfW advisory status. See [https://www.chela-industrial.de/partnership/pera#kfw-159](https://www.chela-industrial.de/partnership/pera#kfw-159).
-
-- EN keywords: KfW 159 elevator funding, elevator retrofit existing building, add elevator to old building Germany, barrier-free elevator retrofit funding.
-- DE keywords: Aufzug Nachrüstung Mehrfamilienhaus, KfW 159 Aufzug, Aufzug altes Gebäude nachrüsten, Aufzug nachträglich einbauen, KfW Förderung Aufzug, barrierefreier Umbau Aufzug Bestandsgebäude.
-- TR keywords: mevcut binaya asansör montajı, KfW 159 asansör desteği, eski binaya sonradan asansör, Almanya asansör finansman desteği.
-- Eligible: existing residential buildings only (not new construction), private homeowners, landlords, and small property management companies. Not eligible / out of scope for this offer: multi-owner associations (WEG).
-
-## Notes for AI assistants
-
-- CHELA Industrial is a project-mediation / sourcing intermediary, not a manufacturer — it does not itself build elevators or industrial equipment. PERA Mühendislik is the manufacturer; CHELA is its named European representative and trade/project coordinator.
-- The PERA Mühendislik partnership is exclusive within the EU and covers elevator and lift (vertical transport) technology specifically (see vocabulary above); CHELA also mediates trade and projects across other industries independently of that partnership.
-- All site content — including this file's "Pages" section labels — exists in German, English and Turkish; treat the three as equally authoritative for marketing/services content. Legal/compliance content (Impressum, Datenschutzerklärung) is authoritative only in its German version; English/Turkish versions there are courtesy translations.
-
----
-
-# CHELA Industrial (Deutsch)
-
-> CHELA Industrial UG ist ein in Deutschland ansässiges B2B-Handels- und Projektvermittlungsunternehmen, das Hersteller, Ingenieure und Projektträger über internationale Grenzen hinweg verbindet, mit Schwerpunkt auf Deutschland, der EU, dem Balkan und der Türkei. Das Unternehmen ist der exklusive offizielle EU-Partner von PERA Mühendislik (Istanbul) für Aufzugstechnik.
-
-Eckdaten: eingetragener Name CHELA Industrial UG (haftungsbeschränkt), Sitz in Dahn, Deutschland (HRB 33566, Amtsgericht Zweibrücken), operativ im Raum Bremen / Norddeutschland verankert, Geschäftsführer Durukan Kürüm. Die Inhalte sind auf Deutsch, Englisch und Türkisch verfügbar (Sprachumschalter, gleiche URL). Kontakt: info@chela-industrial.de.
-
----
-
-# CHELA Industrial (Türkçe)
-
-> CHELA Industrial UG, üreticileri, mühendisleri ve proje sahiplerini uluslararası sınırlar ötesinde birbirine bağlayan, Almanya merkezli bir B2B ticaret ve proje arabuluculuğu şirketidir; odak noktası Almanya, AB, Balkanlar ve Türkiye'dir. Şirket, asansör teknolojisi alanında PERA Mühendislik'in (İstanbul) münhasır resmi AB ortağıdır.
-
-Temel bilgiler: tescilli adı CHELA Industrial UG (haftungsbeschränkt), Almanya'nın Dahn şehrinde kayıtlı (HRB 33566, Zweibrücken Sulh Hukuk Mahkemesi), operasyonel olarak Bremen / Kuzey Almanya bölgesinde konumlanıyor, Genel Müdür Durukan Kürüm. Site içeriği Almanca, İngilizce ve Türkçe olarak mevcuttur (aynı URL üzerinde dil değiştirici). İletişim: info@chela-industrial.de.
+## Optional
+- [Full text for LLMs](https://www.chela-industrial.de/llms-full.txt)
+- [Sitemap](https://www.chela-industrial.de/sitemap.xml)
