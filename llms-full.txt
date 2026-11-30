@@ -44,12 +44,12 @@ URL: https://www.chela-industrial.de/en/pera/produkte/lastenaufzuege/
 Freight lifts are designed for heavy loads in industry and commerce. PERA builds high tonnages and long travel and engineers each project to site conditions.
 
 - Use: Factories, warehouses, workshops, hangars, data centres
-- Load: 7,400 kg (Arter), 10 t, 15 t; lifting platform up to 23 t
-- Travel: 46 m with 12 stops (Arter); 22 m at 10 t
+- Load: 7,400 kg (Arter), 15 t; above that as a lifting platform up to 23 t
+- Travel: 46 m with 12 stops (Arter)
 - Cabin: 2650 × 4750 × 3900 mm, door 2500 × 3700 mm (Arter)
 
 Q: Which loads and heights has PERA already built?
-A: References: 7,400 kg at 46 m (Arter), 10 t at 22 m, a 15 t lift and a 23 t lifting platform. PERA clarifies other values project by project.
+A: References: 7,400 kg at 46 m (Arter) and a 15 t lift. Lifting platforms (EN 81-31) add 10 t at 22 m and 23 t. PERA clarifies other values project by project.
 
 Q: What does CHELA need for a freight lift quotation?
 A: Payload and size of the largest load, travel and number of stops, shaft dimensions or installation situation, type of loading and place of use. A sketch or photos are enough for a first step.
@@ -68,7 +68,7 @@ Q: May people ride on the platform?
 A: No. Staff may only step on the platform to load or unload. Nobody may be on it while it moves. This is how PERA describes its use.
 
 Q: Lifting platform or freight lift?
-A: A lifting platform carries heavy, bulky loads without a cabin, and its own locking on each floor holds the level. A freight lift has a cabin with doors. Which design fits depends on load, size and operation. PERA clarifies it for each project.
+A: A lifting platform (EN 81-31) carries heavy, bulky loads without a cabin. It has no cabin door and no cabin control panel, and its own locking on each floor holds the level. A freight lift (EN 81-20) has a cabin with a cabin door and control panel, and people travel in it. Which design fits depends on load, size and operation. PERA clarifies it for each project.
 
 ## Vehicle lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/autoaufzuege/
@@ -122,14 +122,14 @@ A: Yes. For the İsdemir steelworks in İskenderun, PERA supplied an ex-proof pa
 ## PeraGuard® locking device
 URL: https://www.chela-industrial.de/en/pera/produkte/peraguard/
 
-PeraGuard® is a hydraulic-mechanical locking system from PERA. It holds the lift at floor level so the floor does not sink while heavy loads are put in and taken out, and the mechanics do not fatigue.
+PeraGuard® is a hydraulic-mechanical locking system from PERA. It holds the lifting platform at floor level so the floor does not sink while heavy loads are put in and taken out, and the mechanics do not fatigue.
 
 - Use: Forklift loading, brief extra load, protecting the structure
 - Note: The design follows the capacity of the lift.
 - Reference: 23 t lifting platform with four PeraGuard® locks; 10 t installations with PeraGuard®
 
-Q: Why does a freight lift need PeraGuard®?
-A: When a forklift drives in, the load changes and the cabin sinks. Without a lock the system keeps re-levelling and the material fatigues. PeraGuard® holds the level.
+Q: Why does a lifting platform need PeraGuard®?
+A: When a forklift drives in, the load changes and the platform sinks. Without a lock the system keeps re-levelling and the material fatigues. PeraGuard® holds the level.
 
 ## Heliport lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/heliport-aufzuege/
@@ -213,7 +213,7 @@ Q: I am looking for a partner or solution for a project. What do you need from m
 A: A short description: task, location, quantity or size and the time frame you need. We review the need, propose how to work together and agree it on a project basis.
 
 Q: In which countries and languages does CHELA work?
-A: We work in Germany and Europe. You can reach us in German, English and Turkish.
+A: We work in Germany and Europe. You can reach us in German, English, Turkish and Bulgarian.
 
 ## Legal framework and standards, as of 26 Nov 2026
 
@@ -221,7 +221,7 @@ Which rule applies to your installation depends on its design and use. This over
 
 - Lifts Directive 2014/33/EU: Governs placing on the market and putting into service of lifts and safety components in the EU. Basis for CE marking and conformity assessment.
 - EN 81-20 and EN 81-50 (2020 edition): Safety rules for passenger and goods passenger lifts (81-20) and tests of lift components (81-50).
-- EN 81-31 (2024 edition): Goods-only lifts that people may enter for loading. The 2024 edition replaces the 2010 one. Linked to the Machinery Directive. PERA names the standard for the 23 t lifting platform.
+- EN 81-31 (2024 edition): Platforms that carry goods only: people step onto the platform to load it, but nobody travels on it. The 2024 edition replaces the 2010 one. Linked to the Machinery Directive. PERA names the standard for the 23 t lifting platform.
 - Machinery Directive 2006/42/EC, replaced on 20 Jan 2027 by Machinery Regulation (EU) 2023/1230: Applies to equipment outside the Lifts Directive, for example certain lifting platforms depending on design. The Regulation replaces the Directive on 20 Jan 2027.
 - ATEX 2014/34/EU and 1999/92/EC: Equipment for potentially explosive atmospheres (2014/34/EU) and protection of workers (1999/92/EC). In Germany the 11th ProdSV (2014/34/EU) and the BetrSichV and GefStoffV (1999/92/EC) implement these. The operator defines the zones.
 - BetrSichV and ZÜS inspection: Operator duties in Germany. Inspections by an approved body (ZÜS): main inspection at the latest every two years, plus an intermediate inspection halfway.
@@ -233,6 +233,6 @@ PERA states the applicable rules for each project. This is orientation, not lega
 - Company: CHELA Industrial UG (haftungsbeschränkt), HRB 33566, Amtsgericht Zweibrücken
 - Managing director: Durukan Kürüm
 - Role: Trade and mediation company for industrial technology
-- Languages: German, English, Turkish
+- Languages: German, English, Turkish, Bulgarian
 - Details as of: November 2026
 
