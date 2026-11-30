@@ -3,66 +3,79 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 Disallow: /*?*
 
 User-agent: GPTBot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Claude-User
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 User-agent: Googlebot
 Allow: /
 Disallow: /api/
 Disallow: /preview/
+Disallow: /search/
 
 Sitemap: https://www.chela-industrial.de/sitemap.xml
