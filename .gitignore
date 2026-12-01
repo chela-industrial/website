@@ -1,0 +1,31 @@
+# Internal / working files must never be committed (GitHub Pages publishes everything in this repo)
+Claude outputs/
+claude outputs/
+Claude-outputs/
+_intern*/
+Repo_Aussortiert*/
+scripts/
+*Worksheet*.pdf
+*Vorschau*
+*Aenderungsvorschau*
+mockup*.html
+*preview*.html
+*_preview*
+sx_*.png
+desktop_*.png
+mobile_*.png
+screenshot*
+Screenshot*
+*.zip
+*.pptx
+*.docx
+*.xlsx
+*.psd
+*.log
+.env
+.env.*
+node_modules/
+Thumbs.db
+.DS_Store
+*.bak
+*~
