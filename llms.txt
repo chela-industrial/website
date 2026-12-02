@@ -26,6 +26,20 @@ Facts for citation: CHELA Industrial UG (haftungsbeschränkt), Erfweiler Straße
 - [About CHELA](https://www.chela-industrial.de/en/ueber-chela/): roles, working method, company facts
 - [Contact](https://www.chela-industrial.de/en/kontakt/): project enquiries and partnership requests
 
+## Planning guides (Ratgeber)
+- [Planning guides for special lifts](https://www.chela-industrial.de/en/pera/ratgeber/): Planning guides on heliport, explosion-protected, freight, car, panoramic and other special lifts from PERA: what to decide and which rules apply.
+- [A lift to the rooftop helipad: what to plan](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-dachlandeplatz/): What to settle before you enquire, and what PERA has delivered at rooftop landing pads.
+- [Explosion-proof lifts: zones, categories and ignition protection](https://www.chela-industrial.de/en/pera/ratgeber/ex-geschuetzter-aufzug/): Which details set the Ex design, who defines the zone and what PERA has supplied for ATEX areas.
+- [Planning a freight lift: rated load, size and standard](https://www.chela-industrial.de/en/pera/ratgeber/lastenaufzug-planen/): How loading, cabin size and legal framework fit together, with PERA references up to 7,400 kg at 46 m.
+- [Platform or freight lift: EN 81-31 and the PeraGuard lock](https://www.chela-industrial.de/en/pera/ratgeber/hubplattform-oder-lastenaufzug/): When a platform is the right choice, what EN 81-31 sets out and how PeraGuard holds the level during forklift loading.
+- [A car lift for the garage: vehicle dimensions, pit and space](https://www.chela-industrial.de/en/pera/ratgeber/autoaufzug-tiefgarage/): Which vehicle data set the cabin and what to settle on entry, pit and law.
+- [Lift for a yacht or ship: what to settle before you enquire](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-yacht-schiff/): Classification, shipboard environment and operation of a marine lift, with PERA’s Cosmos Moonlight and superyacht references.
+- [Lift for transport robots: interface, cabin and operation](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-transportroboter/): How a lift works with transport robots and passengers, with PERA’s private hospital reference.
+- [Small goods lift, dumbwaiter or freight lift: the differences](https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/): How small goods, dumbwaiter, freight and passenger lifts differ and which rules apply to a small goods lift.
+- [Planning a panoramic lift: glass components, shaft and outdoor use](https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/): Which glass components a panoramic lift has, what the shaft requires and what to settle outdoors.
+- [Hydraulic or rope lift: when each solution fits](https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/): How drive, machine room, power failure and standard differ between hydraulic and rope lifts, with PERA references.
+- [Special lifts for projects in Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Contact in Bremen for PERA special lifts and platforms in Northern Germany: process, legal framework, suitable product lines.
+
 ## Optional
 - [Full text for LLMs](https://www.chela-industrial.de/llms-full.txt)
 - [Sitemap](https://www.chela-industrial.de/sitemap.xml)
