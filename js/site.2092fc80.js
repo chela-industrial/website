@@ -182,7 +182,7 @@ $('.burger').addEventListener('click',()=>{const o=document.body.classList.toggl
 $$('#mm a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');$('.burger').setAttribute('aria-expanded','false')}));
 $$('.sb').forEach(sb=>{sb.addEventListener('mouseleave',()=>sb.classList.remove('shut'));sb.addEventListener('mouseenter',()=>sb.classList.remove('shut'));sb.addEventListener('focusin',()=>{if(!sb._g)sb.classList.remove('shut')});sb.addEventListener('click',e=>{if(e.target.closest('.sub a')){sb.classList.add('shut');const f=document.activeElement;if(f&&f.blur)f.blur()}})});
 addEventListener('keydown',e=>{if(e.key==='Escape'){const sb=document.querySelector('.sb:focus-within,.sb:hover');if(sb){sb._g=1;sb.classList.add('shut');const a=sb.querySelector(':scope>a');if(a)a.focus();sb._g=0}}});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('menu-open')){document.body.classList.remove('menu-open');$('.burger').focus()}});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('menu-open')){document.body.classList.remove('menu-open');$('.burger').setAttribute('aria-expanded','false');$('.burger').focus()}});
 
 /* ---------- projects filter ---------- */
 $$('.filters button').forEach(b=>b.addEventListener('click',()=>{
@@ -255,9 +255,73 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-sc]');if(!
   });
 })();
 $('.skip').addEventListener('click',e=>{e.preventDefault();$('#main').focus()});
+/* ---------- lift-door page transition (multi-page) ---------- */
+(function(){
+const FL=["home", "pera", "gebaeude", "industrie", "einsatz", "bestand", "produkte", "projekte", "technik", "events", "ueber", "kontakt", "impressum", "datenschutz", "pr_yolcu", "pr_panorama", "pr_hydraulik", "pr_lasten", "pr_plattform", "pr_fahrzeug", "pr_kleingut", "pr_exschutz", "pr_peraguard", "pr_heliport", "pr_marine", "pr_autonom", "gd_hub", "gd_heliport", "gd_exschutz", "gd_lasten", "gd_plattform", "gd_fahrzeug", "gd_marine", "gd_autonom", "gd_kleingut", "gd_panorama", "gd_hydraulik", "gd_region", "404"],FLB=["EG", "2", "2", "2", "2", "2", "2", "2", "2", "3", "1", "4", "U", "U", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "U"],FLI=[0, 2, 2, 2, 2, 2, 2, 2, 2, 3, 1, 4, -1, -1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, -1],PATHS={"/": "home", "/en/": "home", "/tr/": "home", "/pera/": "pera", "/en/pera/": "pera", "/tr/pera/": "pera", "/pera/gebaeude/": "gebaeude", "/en/pera/gebaeude/": "gebaeude", "/tr/pera/gebaeude/": "gebaeude", "/pera/industrie/": "industrie", "/en/pera/industrie/": "industrie", "/tr/pera/industrie/": "industrie", "/pera/einsatz/": "einsatz", "/en/pera/einsatz/": "einsatz", "/tr/pera/einsatz/": "einsatz", "/pera/nachruestung/": "bestand", "/en/pera/nachruestung/": "bestand", "/tr/pera/nachruestung/": "bestand", "/pera/produkte/": "produkte", "/en/pera/produkte/": "produkte", "/tr/pera/produkte/": "produkte", "/pera/projekte/": "projekte", "/en/pera/projekte/": "projekte", "/tr/pera/projekte/": "projekte", "/pera/technik/": "technik", "/en/pera/technik/": "technik", "/tr/pera/technik/": "technik", "/events/": "events", "/en/events/": "events", "/tr/events/": "events", "/ueber-chela/": "ueber", "/en/ueber-chela/": "ueber", "/tr/ueber-chela/": "ueber", "/kontakt/": "kontakt", "/en/kontakt/": "kontakt", "/tr/kontakt/": "kontakt", "/impressum/": "impressum", "/en/impressum/": "impressum", "/tr/impressum/": "impressum", "/datenschutz/": "datenschutz", "/en/datenschutz/": "datenschutz", "/tr/datenschutz/": "datenschutz", "/pera/produkte/personenaufzuege/": "pr_yolcu", "/en/pera/produkte/personenaufzuege/": "pr_yolcu", "/tr/pera/produkte/personenaufzuege/": "pr_yolcu", "/pera/produkte/panoramaaufzuege/": "pr_panorama", "/en/pera/produkte/panoramaaufzuege/": "pr_panorama", "/tr/pera/produkte/panoramaaufzuege/": "pr_panorama", "/pera/produkte/hydraulikaufzuege/": "pr_hydraulik", "/en/pera/produkte/hydraulikaufzuege/": "pr_hydraulik", "/tr/pera/produkte/hydraulikaufzuege/": "pr_hydraulik", "/pera/produkte/lastenaufzuege/": "pr_lasten", "/en/pera/produkte/lastenaufzuege/": "pr_lasten", "/tr/pera/produkte/lastenaufzuege/": "pr_lasten", "/pera/produkte/hubplattformen/": "pr_plattform", "/en/pera/produkte/hubplattformen/": "pr_plattform", "/tr/pera/produkte/hubplattformen/": "pr_plattform", "/pera/produkte/autoaufzuege/": "pr_fahrzeug", "/en/pera/produkte/autoaufzuege/": "pr_fahrzeug", "/tr/pera/produkte/autoaufzuege/": "pr_fahrzeug", "/pera/produkte/kleingueteraufzuege/": "pr_kleingut", "/en/pera/produkte/kleingueteraufzuege/": "pr_kleingut", "/tr/pera/produkte/kleingueteraufzuege/": "pr_kleingut", "/pera/produkte/ex-schutz-aufzuege/": "pr_exschutz", "/en/pera/produkte/ex-schutz-aufzuege/": "pr_exschutz", "/tr/pera/produkte/ex-schutz-aufzuege/": "pr_exschutz", "/pera/produkte/peraguard/": "pr_peraguard", "/en/pera/produkte/peraguard/": "pr_peraguard", "/tr/pera/produkte/peraguard/": "pr_peraguard", "/pera/produkte/heliport-aufzuege/": "pr_heliport", "/en/pera/produkte/heliport-aufzuege/": "pr_heliport", "/tr/pera/produkte/heliport-aufzuege/": "pr_heliport", "/pera/produkte/marine-aufzuege/": "pr_marine", "/en/pera/produkte/marine-aufzuege/": "pr_marine", "/tr/pera/produkte/marine-aufzuege/": "pr_marine", "/pera/produkte/autonome-aufzuege/": "pr_autonom", "/en/pera/produkte/autonome-aufzuege/": "pr_autonom", "/tr/pera/produkte/autonome-aufzuege/": "pr_autonom", "/pera/ratgeber/": "gd_hub", "/en/pera/ratgeber/": "gd_hub", "/tr/pera/ratgeber/": "gd_hub", "/pera/ratgeber/aufzug-dachlandeplatz/": "gd_heliport", "/en/pera/ratgeber/aufzug-dachlandeplatz/": "gd_heliport", "/tr/pera/ratgeber/aufzug-dachlandeplatz/": "gd_heliport", "/pera/ratgeber/ex-geschuetzter-aufzug/": "gd_exschutz", "/en/pera/ratgeber/ex-geschuetzter-aufzug/": "gd_exschutz", "/tr/pera/ratgeber/ex-geschuetzter-aufzug/": "gd_exschutz", "/pera/ratgeber/lastenaufzug-planen/": "gd_lasten", "/en/pera/ratgeber/lastenaufzug-planen/": "gd_lasten", "/tr/pera/ratgeber/lastenaufzug-planen/": "gd_lasten", "/pera/ratgeber/hubplattform-oder-lastenaufzug/": "gd_plattform", "/en/pera/ratgeber/hubplattform-oder-lastenaufzug/": "gd_plattform", "/tr/pera/ratgeber/hubplattform-oder-lastenaufzug/": "gd_plattform", "/pera/ratgeber/autoaufzug-tiefgarage/": "gd_fahrzeug", "/en/pera/ratgeber/autoaufzug-tiefgarage/": "gd_fahrzeug", "/tr/pera/ratgeber/autoaufzug-tiefgarage/": "gd_fahrzeug", "/pera/ratgeber/aufzug-yacht-schiff/": "gd_marine", "/en/pera/ratgeber/aufzug-yacht-schiff/": "gd_marine", "/tr/pera/ratgeber/aufzug-yacht-schiff/": "gd_marine", "/pera/ratgeber/aufzug-transportroboter/": "gd_autonom", "/en/pera/ratgeber/aufzug-transportroboter/": "gd_autonom", "/tr/pera/ratgeber/aufzug-transportroboter/": "gd_autonom", "/pera/ratgeber/kleingueteraufzug-unterschiede/": "gd_kleingut", "/en/pera/ratgeber/kleingueteraufzug-unterschiede/": "gd_kleingut", "/tr/pera/ratgeber/kleingueteraufzug-unterschiede/": "gd_kleingut", "/pera/ratgeber/panoramaaufzug-planen/": "gd_panorama", "/en/pera/ratgeber/panoramaaufzug-planen/": "gd_panorama", "/tr/pera/ratgeber/panoramaaufzug-planen/": "gd_panorama", "/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/": "gd_hydraulik", "/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/": "gd_hydraulik", "/tr/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/": "gd_hydraulik", "/pera/norddeutschland/": "gd_region", "/en/pera/norddeutschland/": "gd_region", "/tr/pera/norddeutschland/": "gd_region"};
+const doors=$('#doors'),fd=$('#fd'),fdt=$('#fdt'),root=document.documentElement,here=document.body.dataset.page;
+if(!doors||!fd||!fdt)return;
+let busy=false;
+const arr=window.__door;
+if(arr&&!RM){
+  first=false;
+  fd.className=arr.d;fdt.textContent=arr.l;
+  doors.classList.add('on','shut');void doors.offsetWidth;root.classList.remove('door-pre');
+  const h=$('img[fetchpriority=high]'),wait=h&&!h.complete?new Promise(r=>{h.addEventListener('load',r,{once:true});setTimeout(r,250)}):Promise.resolve();
+  wait.then(()=>setTimeout(()=>{
+    doors.classList.add('opening');doors.classList.remove('shut');
+    setTimeout(()=>doors.classList.remove('on','opening'),240);
+  },40));
+}else root.classList.remove('door-pre');
+const hsel=()=>$$('main h1,main h2,main h3,main h4').filter(h=>h.offsetParent&&!h.closest('[hidden]'));
+const LG=window.__lang;
+if(LG&&!RM)first=false;
+window.__langRestore=function(){
+  if(!LG)return;
+  const hs=hsel();let y=LG.y;
+  if(LG.i>=0&&hs[LG.i])y=hs[LG.i].getBoundingClientRect().top+scrollY-LG.d;
+  scrollTo(0,Math.max(0,Math.round(y)));onScroll();
+  root.classList.add('lang-in');root.classList.remove('lang-pre');
+};
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('.lang a[href]');
+  if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.getAttribute('aria-current')==='true')return;
+  e.preventDefault();
+  let i=-1,d=0;hsel().forEach((h,k)=>{const t=h.getBoundingClientRect().top;if(t<=1){i=k;d=t}});
+  try{sessionStorage.setItem('chela-lang',JSON.stringify({i:i,d:d,y:scrollY,t:Date.now()}))}catch(x){}
+  let href=a.href;if(here==='kontakt'&&location.hash&&href.indexOf('#')<0)href+=location.hash;
+  if(!RM)root.classList.add('lang-out');
+  setTimeout(()=>{location.href=href},RM?0:90);
+});
+const norm=p=>p.endsWith('/')?p:p+'/';
+const CN=navigator.connection||{};const LOW=!!(CN.saveData||(navigator.deviceMemory&&navigator.deviceMemory<=2));
+/* prefetch the next page on hover / touch so a click opens it from cache */
+(function(){if(CN.saveData||/(^|-)2g$/.test(CN.effectiveType||''))return;const seen=new Set();
+  const pf=h=>{try{const u=new URL(h,location.href);u.hash='';if(u.origin!==location.origin||u.href===location.href.split('#')[0]||seen.has(u.href)||/\.(pdf|txt|xml|webp|png|jpg|mp4)$/i.test(u.pathname))return;seen.add(u.href);const l=document.createElement('link');l.rel='prefetch';l.href=u.href;document.head.appendChild(l)}catch(x){}};
+  ['pointerover','touchstart','focusin'].forEach(ev=>document.addEventListener(ev,e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a&&(!a.target||a.target==='_self'))pf(a.href)},{passive:true,capture:true}))})();
+document.addEventListener('click',e=>{
+  if(RM||LOW||busy||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  const a=e.target.closest&&e.target.closest('a[href]');
+  if(!a||(a.target&&a.target!=='_self')||a.hasAttribute('download')||a.closest('.lang'))return;
+  let u;try{u=new URL(a.href,location.href)}catch(x){return}
+  if(u.origin!==location.origin)return;
+  const to=PATHS[norm(u.pathname)];
+  const ia=FL.indexOf(here),ib=FL.indexOf(to);
+  if(!to||to===here||ia<0||ib<0||FLI[ia]===FLI[ib])return;   /* same floor: no door */
+  e.preventDefault();busy=true;
+  fd.className=FLI[ib]<FLI[ia]?'dn':'up';fdt.textContent=FLB[ib];
+  try{sessionStorage.setItem('chela-door',JSON.stringify({d:fd.className,l:FLB[ib],t:Date.now()}))}catch(x){}
+  doors.classList.add('on');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>doors.classList.add('shut')));
+  setTimeout(()=>{location.href=u.href},190);
+  setTimeout(()=>{busy=false;doors.classList.remove('on','shut')},5000);
+});
+addEventListener('pageshow',e=>{if(e.persisted){busy=false;root.classList.remove('lang-out','lang-pre');doors.classList.remove('on','shut','opening');root.classList.remove('door-pre')}});
+})();
+
 /* ---------- start ---------- */
 initPage();fixHeadings(pg0());setup();kontaktShow();mcUpdate();
 document.documentElement.classList.add('chela-on');
+window.__langRestore&&window.__langRestore();
 $('.skip').addEventListener('click',e=>{e.preventDefault();$('#main').focus()});
 
 /* ---------- Round 11: gallery filmstrip + video facade ---------- */
@@ -416,6 +480,10 @@ function evInit(pg){
   tab.addEventListener('click',()=>open(false));
   box.addEventListener('click',e=>{if(e.target.closest('.evp-a'))close()});
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen&&box.contains(document.activeElement)){close();tab.hidden||tab.focus()}});
+  /* keep the card off the footer links: fade it out while the footer is on screen */
+  const ftEl=document.querySelector('.ft');let ftOn=false;
+  const nearFt=()=>{if(!ftEl)return;const on=ftEl.getBoundingClientRect().top<innerHeight-24;if(on!==ftOn){ftOn=on;box.classList.toggle('ft',on)}};
+  addEventListener('scroll',nearFt,{passive:true});addEventListener('resize',nearFt);
   addEventListener('scroll',auto,{passive:true});
     document.addEventListener('chela:consent',()=>setTimeout(auto,600));
   fill();setTimeout(auto,1600);
