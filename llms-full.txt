@@ -587,3 +587,40 @@ A: Installation is done with local partners whom CHELA vets beforehand. The offe
 Q: Who inspects the lift before commissioning?
 A: An approved inspection body tests passenger lifts before first use; the main inspection follows at most every two years.
 
+## Planning guide: A lift from Turkey: what applies in Europe
+URL: https://www.chela-industrial.de/en/pera/aufzug-aus-der-tuerkei/
+German: https://www.chela-industrial.de/pera/aufzug-aus-der-tuerkei/
+Turkish: https://www.chela-industrial.de/tr/pera/aufzug-aus-der-tuerkei/
+
+At a glance:
+- Manufacturer: PERA Mühendislik, Istanbul. Design, manufacture and installation of lifts since 1992.
+- Contact in Europe: CHELA Industrial, exclusive sales and sourcing partner of PERA in Europe, contact in Bremen.
+- Legal framework: EU Lifts Directive 2014/33/EU; in Germany, additionally an inspection by an approved inspection body.
+- Documents: The offer states which conformity documents and certificates belong to your installation.
+
+Standards and approvals:
+
+Q: May a lift from Turkey be operated in Germany and the EU?
+A: Yes, if it meets the requirements of Directive 2014/33/EU and the required documents and inspections are in place. The country of origin is not a criterion. CHELA and PERA settle who provides which document before the offer.
+
+Q: What CE requirements apply to a lift from a non-EU country?
+A: The same as for any lift in the EU: it meets Directive 2014/33/EU, carries the CE marking and is put into service with an EU declaration of conformity. Safety components such as the safety gear or the overspeed governor have their own certificates, depending on the procedure with the involvement of a notified body. It must also be clear who takes responsibility as the installer. This is orientation, not legal advice.
+
+Q: How does the acceptance inspection of a lift from a non-EU manufacturer work in Germany?
+A: Two bodies are involved. A notified body takes part in the conformity assessment, depending on the procedure. In Germany an approved inspection body (ZÜS, for example TÜV) then tests the lift before first use under the Industrial Safety Ordinance (BetrSichV). Ask the inspection body in advance which documents it requires; typically these are the EU declaration of conformity, the certificates of the safety components and the instructions. For PERA projects, CHELA and PERA settle these documents before the offer.
+
+Q: Who is my contact in Europe?
+A: CHELA Industrial, exclusive sales and sourcing partner of PERA Mühendislik in Europe, with a contact in Bremen. Enquiry, clarification with PERA and quotation run through CHELA.
+
+Q: Who builds the lifts?
+A: PERA Mühendislik has designed, manufactured and installed lifts in Istanbul since 1992, with references in Turkey and internationally.
+
+Q: Who installs the lift on site?
+A: Installation is done with local partners whom CHELA vets beforehand. The offer sets out who does what.
+
+Q: I have already contacted PERA or seen a PERA video. What next?
+A: Write to us through the contact form and say that there has already been contact. We clarify the status with PERA so you do not have to explain anything twice, and handle enquiry and offer for Europe through CHELA.
+
+Q: Does this page also apply to projects in Turkey?
+A: No. It covers projects in Europe. For projects in Turkey, contact PERA Mühendislik directly.
+

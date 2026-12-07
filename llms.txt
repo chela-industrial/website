@@ -2,7 +2,7 @@
 
 > CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, manufacturing lifts since 1992) for Europe. Product range: passenger, panoramic, hydraulic, freight, vehicle and small-goods lifts, lifting platforms up to 23 t, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries for Europe go through CHELA; PERA designs and manufactures; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
 
-Facts for citation: CHELA Industrial UG (haftungsbeschränkt), Erfweiler Straße 12, 66994 Dahn, Germany; HRB 33566, Amtsgericht Zweibrücken; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
+Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sourcing company, not a manufacturer; PERA Mühendislik manufactures. Registered office: Erfweiler Straße 12, 66994 Dahn, Germany; contact office in Bremen; no branch in Hamburg or Hannover; HRB 33566, Amtsgericht Zweibrücken; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
 
 ## Product range (PERA Mühendislik)
 - [Passenger lifts](https://www.chela-industrial.de/en/pera/produkte/personenaufzuege/): Comfortable and quiet, engineered for each building.
@@ -39,6 +39,7 @@ Facts for citation: CHELA Industrial UG (haftungsbeschränkt), Erfweiler Straße
 - [Planning a panoramic lift: glass components, shaft and outdoor use](https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/): Which glass components a panoramic lift has, what the shaft requires and what to settle outdoors.
 - [Hydraulic or rope lift: when each solution fits](https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/): How drive, machine room, power failure and standard differ between hydraulic and rope lifts, with PERA references.
 - [Special lifts for projects in Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Contact in Bremen for PERA special lifts and platforms in Northern Germany: process, legal framework, suitable product lines.
+- [A lift from Turkey: what applies in Europe](https://www.chela-industrial.de/en/pera/aufzug-aus-der-tuerkei/): What planners and operators should check when the lift comes from PERA in Istanbul: CE marking, declaration of conformity, installation, inspection, contact.
 
 ## Optional
 - [Full text for LLMs](https://www.chela-industrial.de/llms-full.txt)
