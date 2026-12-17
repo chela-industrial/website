@@ -30,7 +30,7 @@
 <link rel="manifest" href="/assets/manifest.json">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/3f6d0a8155.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/8f54f2b512.woff2" crossorigin>
-<link rel="preload" as="image" href="/img/hero_poster.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/img/hero_poster_m.webp" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high"><link rel="preload" as="image" href="/img/hero_poster.webp" media="(min-width:901px), (orientation:landscape)" fetchpriority="high">
 <link rel="stylesheet" href="/css/site.88f4a188.css">
 <style>html.door-pre #doors{visibility:visible;pointer-events:auto}html.door-pre .door{transform:none!important;transition:none!important}html.door-pre #fd{opacity:1!important;transition:none!important}html.lang-pre body{opacity:0}html.lang-in body{transition:opacity .22s}html.lang-out body{opacity:0;transition:opacity .15s}</style>
 <script>document.documentElement.className='js';try{var d=sessionStorage.getItem('chela-door'),l=sessionStorage.getItem('chela-lang');var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(d){sessionStorage.removeItem('chela-door');d=JSON.parse(d);if(Date.now()-d.t<8000&&!rm){window.__door=d;document.documentElement.className='js door-pre';setTimeout(function(){document.documentElement.classList.remove('door-pre')},3500)}}if(l){sessionStorage.removeItem('chela-lang');l=JSON.parse(l);if(Date.now()-l.t<8000){window.__lang=l;if(!rm){document.documentElement.className='js lang-pre';setTimeout(function(){document.documentElement.classList.remove('lang-pre')},3500)}}}}catch(e){}</script>
@@ -61,8 +61,14 @@
  <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="de" lang="de">DE</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">TR</a></div></div>
 <main id="main" tabindex="-1" style="outline:0"><section class="pg" id="pg-home" data-page="home">
 <section class="hero vid"><div class="hero-pin">
- <div class="hv" aria-hidden="true"><img class="hv-poster" src="/img/hero_poster.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"><video class="hv-v" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback data-w="/media/hero-loop.webm" data-m="/media/hero-loop.mp4"></video></div>
- <p class="ai-b" role="note" data-t="ai_badge" aria-label="Yapay zekâ ile üretildi · temsili görsel">Yapay zekâ ile üretildi · temsili görsel</p>
+ <div class="hv" aria-hidden="true"><picture><source media="(max-width:900px) and (orientation:portrait)" srcset="/img/hero_poster_m.webp"><img class="hv-poster" src="/img/hero_poster.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture><video class="hv-v" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback data-w="/media/hero-loop.webm" data-m="/media/hero-loop.mp4"></video></div>
+<script>
+/* Hero-Loop: Datei je nach Bildschirm waehlen (Hochformat-Handy, Tablet/kleines Laptop, Desktop) */
+(function(){var v=document.querySelector('.hv-v');if(!v)return;
+var p=matchMedia('(max-width:900px) and (orientation:portrait)').matches,t=!p&&matchMedia('(max-width:1280px)').matches;
+if(p){v.dataset.w='/media/hero-loop-m.webm';v.dataset.m='/media/hero-loop-m.mp4'}
+else if(t){v.dataset.w='/media/hero-loop-t.webm';v.dataset.m='/media/hero-loop-t.mp4'}})();
+</script>
  <button type="button" class="hv-btn" id="hvb" aria-pressed="false" aria-label="Arka plan videosunu duraklat"><svg class="i-pa" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg><svg class="i-pl" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3l8 5-8 5z"/></svg></button>
  <div class="wrap hero-grid">
  <div class="hero-tx">
