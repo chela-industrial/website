@@ -447,7 +447,7 @@ function evInit(pg){
   const KEY='chela-evp',DAYS=30*864e5,xb=$('#evp-x');
   const pick=()=>{const t=new Date();t.setHours(0,0,0,0);return list.filter(x=>new Date(x.e+'T23:59:59')>=t).sort((a,b)=>a.s<b.s?-1:1)[0]||null};
   const stamp=()=>{const v=+store.get(KEY);return v>0?v:0};
-  let isOpen=false,ev=null;
+  let isOpen=false,ev=null,autoOpen=false;
   const fill=window.evpFill=()=>{
     ev=pick();if(!ev)return;
     const g=k=>(T[k]||{})[lang]||'';
@@ -460,7 +460,7 @@ function evInit(pg){
   const onEvents=()=>cur==='events';
   const syncTab=()=>{tab.hidden=isOpen||!stamp()||!pick()||onEvents()};
   const open=auto=>{
-    if(isOpen||!pick())return;fill();isOpen=true;box.hidden=false;tab.hidden=true;
+    if(isOpen||!pick())return;fill();isOpen=true;autoOpen=!!auto;box.hidden=false;tab.hidden=true;
     requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('in')));
     if(!auto)setTimeout(()=>xb.focus(),50);
   };
@@ -472,6 +472,7 @@ function evInit(pg){
   const pastHero=()=>{const h=$('#pg-home .hero');if(!h)return false;const r=h.getBoundingClientRect();return r.height>0&&r.bottom<innerHeight*.4};
   const auto=()=>{
     syncTab();
+    if(isOpen&&autoOpen&&homeNow()&&innerWidth<768&&!pastHero()){close();return}  /* phones: never cover the hero CTA when scrolling back up */
     if(isOpen||!pick()||!homeNow()||!ck.hidden)return;
     if(Date.now()-stamp()<DAYS)return;
     if(!pastHero())return;
