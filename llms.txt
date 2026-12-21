@@ -1,44 +1,46 @@
 # CHELA Industrial
 
-> CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, manufacturing lifts since 1992) for Europe. Product range: passenger, panoramic, hydraulic, freight, vehicle and small-goods lifts, lifting platforms up to 23 t, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries for Europe go through CHELA; PERA designs and manufactures; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
+> CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, manufacturing lifts since 1992) for Europe. Product range: passenger, panoramic, hydraulic, goods, vehicle and small-goods lifts, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries for Europe go through CHELA; PERA designs and manufactures; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
 
 Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sourcing company, not a manufacturer; PERA Mühendislik manufactures. Registered office: Erfweiler Straße 12, 66994 Dahn, Germany; contact office in Bremen; no branch in Hamburg or Hannover; HRB 33566, Amtsgericht Zweibrücken; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
 
 ## Product range (PERA Mühendislik)
 - [Passenger lifts](https://www.chela-industrial.de/en/pera/produkte/personenaufzuege/): Comfortable and quiet, engineered for each building.
-- [Panoramic lifts](https://www.chela-industrial.de/en/pera/produkte/panoramaaufzuege/): Glass cabins as part of the architecture.
+- [Panoramic lifts](https://www.chela-industrial.de/en/pera/produkte/panoramaaufzuege/): Glass lift cars as part of the architecture.
 - [Hydraulic lifts](https://www.chela-industrial.de/en/pera/produkte/hydraulikaufzuege/): Cylinder and power-unit drive, machine room freely placed.
-- [Freight lifts](https://www.chela-industrial.de/en/pera/produkte/lastenaufzuege/): High tonnages and long travel.
-- [Lifting platforms](https://www.chela-industrial.de/en/pera/produkte/hubplattformen/): A platform instead of a cabin for heavy, bulky loads.
+- [Goods lifts](https://www.chela-industrial.de/en/pera/produkte/lastenaufzuege/): High tonnages and long travel; with an open platform up to 23 t.
 - [Vehicle lifts](https://www.chela-industrial.de/en/pera/produkte/autoaufzuege/): Cars, SUVs and commercial vehicles between floors.
 - [Small-goods lifts](https://www.chela-industrial.de/en/pera/produkte/kleingueteraufzuege/): Food, files and small loads, fast and safe.
 - [Explosion-protected lifts](https://www.chela-industrial.de/en/pera/produkte/ex-schutz-aufzuege/): To ATEX for gas, vapour and dust.
-- [PeraGuard® locking device](https://www.chela-industrial.de/en/pera/produkte/peraguard/): The cabin holds floor level during loading.
+- [PeraGuard® locking device](https://www.chela-industrial.de/en/pera/produkte/peraguard/): The lift car holds floor level during loading.
 - [Heliport lifts](https://www.chela-industrial.de/en/pera/produkte/heliport-aufzuege/): Access to the landing pad, in changing weather.
 - [Marine lifts](https://www.chela-industrial.de/en/pera/produkte/marine-aufzuege/): For ships, catamarans and yachts, to Türk Loydu inspections.
-- [Autonomous freight lifts](https://www.chela-industrial.de/en/pera/produkte/autonome-aufzuege/): For robots and people in the same lift.
+- [Autonomous goods lifts](https://www.chela-industrial.de/en/pera/produkte/autonome-aufzuege/): For robots and people in the same lift.
 
 ## Company and projects
-- [PERA range overview](https://www.chela-industrial.de/en/pera/produkte/): all twelve product lines with a selector and glossary
+- [PERA range overview](https://www.chela-industrial.de/en/pera/produkte/): all eleven product lines with a selector and glossary
 - [References](https://www.chela-industrial.de/en/pera/projekte/): twelve PERA references
 - [Engineering drawings](https://www.chela-industrial.de/en/pera/technik/): five schematic sheets with published data
 - [Retrofit and funding](https://www.chela-industrial.de/en/pera/nachruestung/): installing a lift in an existing building, KfW 159 funding
 - [About CHELA](https://www.chela-industrial.de/en/ueber-chela/): roles, working method, company facts
 - [Contact](https://www.chela-industrial.de/en/kontakt/): project enquiries and partnership requests
 
+## Synonyms
+- Goods lift (Lastenaufzug, Güteraufzug, freight lift, yük asansörü), vehicle lift (Autoaufzug, car lift, araç asansörü), rated load (Nennlast, Tragfähigkeit, load capacity, kapasite), travel (Förderhöhe, Hubhöhe, seyir mesafesi). Full list in llms-full.txt.
+
 ## Planning guides (Ratgeber)
-- [Planning guides for special lifts](https://www.chela-industrial.de/en/pera/ratgeber/): Planning guides on heliport, explosion-protected, freight, car, panoramic and other special lifts from PERA: what to decide and which rules apply.
+- [Planning guides for special lifts](https://www.chela-industrial.de/en/pera/ratgeber/): Planning guides on heliport, explosion-protected, goods, vehicle, panoramic and other special lifts from PERA: what to decide and which rules apply.
 - [A lift to the rooftop helipad: what to plan](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-dachlandeplatz/): What to settle before you enquire, and what PERA has delivered at rooftop landing pads.
 - [Explosion-proof lifts: zones, categories and ignition protection](https://www.chela-industrial.de/en/pera/ratgeber/ex-geschuetzter-aufzug/): Which details set the Ex design, who defines the zone and what PERA has supplied for ATEX areas.
-- [Planning a freight lift: rated load, size and standard](https://www.chela-industrial.de/en/pera/ratgeber/lastenaufzug-planen/): How loading, cabin size and legal framework fit together, with PERA references up to 7,400 kg at 46 m.
-- [Platform or freight lift: EN 81-31 and the PeraGuard lock](https://www.chela-industrial.de/en/pera/ratgeber/hubplattform-oder-lastenaufzug/): When a platform is the right choice, what EN 81-31 sets out and how PeraGuard holds the level during forklift loading.
-- [A car lift for the garage: vehicle dimensions, pit and space](https://www.chela-industrial.de/en/pera/ratgeber/autoaufzug-tiefgarage/): Which vehicle data set the cabin and what to settle on entry, pit and law.
+- [Planning a goods lift: rated load, size and standard](https://www.chela-industrial.de/en/pera/ratgeber/lastenaufzug-planen/): How loading, lift car size and legal framework fit together, with PERA references up to 7,400 kg at 46 m.
+- [Goods lift with lift car or platform: EN 81-31 and PeraGuard locking](https://www.chela-industrial.de/en/pera/ratgeber/hubplattform-oder-lastenaufzug/): When a goods lift with a platform is the right choice, what EN 81-31 sets out and how PeraGuard holds the level during forklift loading.
+- [A vehicle lift for the garage: vehicle dimensions, pit and space](https://www.chela-industrial.de/en/pera/ratgeber/autoaufzug-tiefgarage/): Which vehicle data set the lift car and what to settle on entry, pit and law.
 - [Lift for a yacht or ship: what to settle before you enquire](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-yacht-schiff/): Classification, shipboard environment and operation of a marine lift, with PERA’s Cosmos Moonlight and superyacht references.
-- [Lift for transport robots: interface, cabin and operation](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-transportroboter/): How a lift works with transport robots and passengers, with PERA’s private hospital reference.
-- [Small goods lift, dumbwaiter or freight lift: the differences](https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/): How small goods, dumbwaiter, freight and passenger lifts differ and which rules apply to a small goods lift.
+- [Lift for transport robots: interface, lift car and operation](https://www.chela-industrial.de/en/pera/ratgeber/aufzug-transportroboter/): How a lift works with transport robots and passengers, with PERA’s private hospital reference.
+- [Small goods lift, dumbwaiter or goods lift: the differences](https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/): How small goods, dumbwaiter, goods and passenger lifts differ and which rules apply to a small goods lift.
 - [Planning a panoramic lift: glass components, shaft and outdoor use](https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/): Which glass components a panoramic lift has, what the shaft requires and what to settle outdoors.
 - [Hydraulic or rope lift: when each solution fits](https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/): How drive, machine room, power failure and standard differ between hydraulic and rope lifts, with PERA references.
-- [Special lifts for projects in Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Contact in Bremen for PERA special lifts and platforms in Northern Germany: process, legal framework, suitable product lines.
+- [Special lifts for projects in Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Contact in Bremen for PERA special lifts in Northern Germany: process, legal framework, suitable product lines.
 - [A lift from Turkey: what applies in Europe](https://www.chela-industrial.de/en/pera/aufzug-aus-der-tuerkei/): What planners and operators should check when the lift comes from PERA in Istanbul: CE marking, declaration of conformity, installation, inspection, contact.
 
 ## Optional

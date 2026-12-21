@@ -12,15 +12,15 @@ Passenger lifts are the most common type of lift for moving people. PERA builds 
 - Reference: Hotel project in Port Harcourt, Nigeria (2023); hydraulic passenger lift in Munich
 
 Q: Which buildings suit PERA passenger lifts?
-A: For residential buildings, offices, hotels, hospitals and cultural buildings. PERA engineers cabin, doors and finishes to the architecture of the project.
+A: For residential buildings, offices, hotels, hospitals and cultural buildings. PERA engineers lift car, doors and finishes to the architecture of the project.
 
 ## Panoramic lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/panoramaaufzuege/
 
-Panoramic lifts have glass cabins and are both a means of transport and an architectural element. PERA designs them to match the language of the building; steel, glass and details are made for each project.
+Panoramic lifts have glass lift cars and are both a means of transport and an architectural element. PERA designs them to match the language of the building; steel, glass and details are made for each project.
 
 - Use: Hotels, office buildings with glass shafts, atria, stairwells, villas
-- Drive: Hydraulic, also with an under-floor cylinder (oval panoramic cabin)
+- Drive: Hydraulic, also with an under-floor cylinder (oval panoramic lift car)
 - Reference: Panoramic lift in a 5-star hotel in Istanbul; villa; glass lift in an office-building atrium shaft
 
 Q: Does PERA supply the glass structure itself?
@@ -29,62 +29,53 @@ A: Yes. PERA designs steel, glass and the other details and manufactures them fo
 ## Hydraulic lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/hydraulikaufzuege/
 
-Hydraulic lifts are driven by cylinders and a power unit. The machine room can sit anywhere in the building, the motor works only on the way up, and the cabin descends on its own weight.
+Hydraulic lifts are driven by cylinders and a power unit. The machine room can sit anywhere in the building, the motor works only on the way up, and the lift car descends on its own weight.
 
 - Advantages: Machine room freely placed, ideally beside the shaft. With a roof structure the lift reaches the terrace level.
-- Note: In a power cut the cabin descends without an extra energy source. Descent speed can be raised independently of the upward speed.
-- Reference: Kaaba area, Mecca: 24 m, 2,500 kg, 1.2 m/s. Industry: 23 t lifting platform with 8.1 m stroke, 15 t freight lift.
+- Note: In a power cut the lift car descends without an extra energy source. Descent speed can be raised independently of the upward speed.
+- Reference: Kaaba area, Mecca: 24 m, 2,500 kg, 1.2 m/s. Industry: 23 t goods lift with platform with 8.1 m travel, 15 t goods lift.
 
 Q: What happens in a power cut?
-A: The cabin can descend without an additional energy source because the downward run uses its own weight. PERA lists this as an advantage of hydraulics.
+A: The lift car can descend without an additional energy source because the downward run uses its own weight. PERA lists this as an advantage of hydraulics.
 
-## Freight lifts
+## Goods lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/lastenaufzuege/
 
-Freight lifts are designed for heavy loads in industry and commerce. PERA builds high tonnages and long travel and engineers each project to site conditions.
+Goods lifts are designed for heavy loads in industry and commerce. PERA builds high tonnages and long travel and engineers each project to site conditions.
 
 - Use: Factories, warehouses, workshops, hangars, data centres
-- Load: 7,400 kg (Arter), 15 t; above that as a lifting platform up to 23 t
-- Travel: 46 m with 12 stops (Arter)
-- Cabin: 2650 × 4750 × 3900 mm, door 2500 × 3700 mm (Arter)
+- Rated load: 7,400 kg (Arter), 15 t; above that with an open platform up to 23 t
+- Travel: 46 m with 12 stops (Arter); 8.1 m at 23 t (EN 81-31, four PeraGuard® locks); 22 m at 10 t with its own lock on each floor
+- Lift car: 2650 × 4750 × 3900 mm, door 2500 × 3700 mm (Arter)
+- With platform (EN 81-31): up to 23 t, platform 5200 × 6200 × 4700 mm, two power units, four cylinders, about 0.10 m/s; 10 t: two platforms of 28 m² and 23 m². Staff may step on the platform while it is loaded or unloaded, never while it moves.
 
 Q: Which loads and heights has PERA already built?
-A: References: 7,400 kg at 46 m (Arter) and a 15 t lift. Lifting platforms (EN 81-31) add 10 t at 22 m and 23 t. PERA clarifies other values project by project.
-
-Q: What does CHELA need for a freight lift quotation?
-A: Payload and size of the largest load, travel and number of stops, shaft dimensions or installation situation, type of loading and place of use. A sketch or photos are enough for a first step.
-
-## Lifting platforms
-URL: https://www.chela-industrial.de/en/pera/produkte/hubplattformen/
-
-Lifting platforms carry heavy and bulky loads between floors without a cabin. PERA builds them for high loads, adapted to the existing structure and long-lived. A locking system of its own on each floor holds the level.
-
-- Use: Factories, warehouses and logistics centres, loading ramps, mezzanines, store rooms
-- Load: Up to 23 t. 23 t: platform 5200 × 6200 × 4700 mm, two power units, four cylinders, about 0.10 m/s. 10 t: two platforms of 28 m² and 23 m²
-- Travel: 8.1 m at 23 t (to EN 81-31, four PeraGuard® locks); 22 m at 10 t with its own lock on each floor
-- Note: Staff may step on the platform while it is loaded or unloaded. Nobody may be on it while it moves.
+A: References: 7,400 kg at 46 m (Arter) and a 15 t lift. Goods lifts with a platform (EN 81-31) add 10 t at 22 m and 23 t. PERA clarifies other values project by project.
 
 Q: May people ride on the platform?
 A: No. Staff may only step on the platform to load or unload. Nobody may be on it while it moves. This is how PERA describes its use.
 
-Q: Lifting platform or freight lift?
-A: A lifting platform (EN 81-31) carries heavy, bulky loads without a cabin. It has no cabin door and no cabin control panel, and its own locking on each floor holds the level. A freight lift (EN 81-20) has a cabin with a cabin door and control panel, and people travel in it. Which design fits depends on load, size and operation. PERA clarifies it for each project.
+Q: Goods lift with a lift car or with a platform?
+A: A goods lift with a platform (EN 81-31) has no car door and no car operating panel, and its own locking on each floor holds the level. A goods lift with a lift car (EN 81-20) has a car door and control panel, and people travel in it. Which design fits depends on rated load, size and operation. PERA clarifies it for each project.
+
+Q: What does CHELA need for a goods lift enquiry?
+A: Rated load and size of the largest load, travel and number of stops, shaft dimensions or installation situation, type of loading and place of use. A sketch or photos are enough for a first step.
 
 ## Vehicle lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/autoaufzuege/
 
-Vehicle lifts move cars, SUVs and commercial vehicles between floors. PERA designs them with a reinforced floor, a large cabin and matching doors for each vehicle type.
+Vehicle lifts move cars, SUVs and commercial vehicles between floors. PERA designs them with a reinforced floor, a large lift car and matching doors for each vehicle type.
 
 - Use: Car parks, shopping centres, showrooms, villas, workshops
 - Load: 8,100 kg (Arter Dolapdere)
 - Travel: 29 m, 3 stops, 1.00 m/s
-- Cabin: 2500 × 5500 × 2500 mm, door 2400 × 2300 mm
+- Lift car: 2500 × 5500 × 2500 mm, door 2400 × 2300 mm
 
-Q: How large is the cabin of a PERA vehicle lift?
-A: In the Arter Dolapdere reference the cabin measures 2500 × 5500 × 2500 mm (W × D × H) and the door 2400 × 2300 mm. PERA fixes dimensions project by project.
+Q: How large is the lift car of a PERA vehicle lift?
+A: In the Arter Dolapdere reference the lift car measures 2500 × 5500 × 2500 mm (W × D × H) and the door 2400 × 2300 mm. PERA fixes dimensions project by project.
 
-Q: Car lift or vehicle hoist?
-A: A car lift runs in a shaft between fixed floors with doors and suits garages and car parks over several storeys. A hoist raises vehicles in the open, for example in a workshop. Please send vehicle type, weight and dimensions.
+Q: Vehicle lift or vehicle hoist?
+A: A vehicle lift runs in a shaft between fixed floors with doors and suits garages and car parks over several storeys. A hoist raises vehicles in the open, for example in a workshop. Please send vehicle type, weight and dimensions.
 
 ## Small-goods lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/kleingueteraufzuege/
@@ -122,13 +113,13 @@ A: Yes. For the İsdemir steelworks in İskenderun, PERA supplied an ex-proof pa
 ## PeraGuard® locking device
 URL: https://www.chela-industrial.de/en/pera/produkte/peraguard/
 
-PeraGuard® is a hydraulic-mechanical locking system from PERA. It holds the lifting platform at floor level so the floor does not sink while heavy loads are put in and taken out, and the mechanics do not fatigue.
+PeraGuard® is a hydraulic-mechanical locking system from PERA. It holds the platform at floor level so the floor does not sink while heavy loads are put in and taken out, and the mechanics do not fatigue.
 
 - Use: Forklift loading, brief extra load, protecting the structure
-- Note: The design follows the capacity of the lift.
-- Reference: 23 t lifting platform with four PeraGuard® locks; 10 t installations with PeraGuard®
+- Note: The design follows the rated load of the lift.
+- Reference: 23 t goods lift with platform with four PeraGuard® locks; 10 t installations with PeraGuard®
 
-Q: Why does a lifting platform need PeraGuard®?
+Q: Why does a goods lift with a platform need PeraGuard®?
 A: When a forklift drives in, the load changes and the platform sinks. Without a lock the system keeps re-levelling and the material fatigues. PeraGuard® holds the level.
 
 ## Heliport lifts
@@ -138,7 +129,7 @@ Heliport lifts link a building to the landing pad on the roof. PERA builds them 
 
 - Reference: Jio World Centre, Mumbai: 2,500 kg, in service since 2022, together with partner Marconi Elevator
 - Reference: LÖSEV children’s town, Ankara: stretcher lift, design completed 2015
-- Note: Related technique: a pool lift with a panoramic cabin and a Hisar lift with marble in the cabin wall
+- Note: Related technique: a pool lift with a panoramic lift car and a Hisar lift with marble in the lift car wall
 
 Q: Where is a PERA heliport lift installed?
 A: For example at the Jio World Centre in Mumbai (2,500 kg, in service since 2022) and at the LÖSEV children’s city in Ankara.
@@ -155,10 +146,10 @@ Marine lifts are designed for ships, catamarans and yachts. PERA supplies lifts 
 Q: Can a lift at sea be monitored remotely?
 A: Yes, according to PERA remote monitoring and control is possible, also at sea.
 
-## Autonomous freight lifts
+## Autonomous goods lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/autonome-aufzuege/
 
-Autonomous freight lifts are designed for robots and people. They talk to the robot, travel to the requested floor by themselves and then wait ready for passengers again.
+Autonomous goods lifts are designed for robots and people. They talk to the robot, travel to the requested floor by themselves and then wait ready for passengers again.
 
 - Reference: APY robot lift in a private hospital
 - Note: Communication with the robot is part of the control system.
@@ -169,31 +160,40 @@ A: The lift returns to standby and carries passengers again.
 ## Glossary
 
 - MRL (machine-room-less): Electric lift whose drive sits in the shaft. PERA lists a 2,000 kg MRL lift with 32 m travel and shaft pressurisation.
-- Travel (stroke): Distance between the lowest and the highest landing. Examples: 8.1 m, 29 m, 46 m.
+- Travel: Distance between the lowest and the highest landing. Examples: 8.1 m, 29 m, 46 m.
 - Hydraulic lift: Lift with a cylinder and power-unit drive. The drive works only upwards, the own weight acts downwards.
 - ATEX: EU Directive 2014/34/EU for equipment in explosive atmospheres.
+- Terms: PERA writes rated load (also called Tragfähigkeit or Nutzlast), lift car (Fahrkorb, Kabine), travel (Hubhöhe, Förderhöhe), goods lift (also goods lift, Lastenaufzug).
 - PeraGuard®: Hydraulic-mechanical lock that holds the lift at floor level.
 - CE and Lifts Directive: PERA states conformity of its lifts under the EU Lifts Directive 2014/33/EU, depending on design also under the Machinery Directive and ATEX. PERA also holds ISO 9001:2015.
 - Türk Loydu: Turkish classification society for ships. It approved the lifts on the Cosmos Moonlight.
 
 ## References
 
-- Arter Museum, Istanbul: Electric freight and vehicle lift
+- Arter Museum, Istanbul: Electric goods lift and vehicle lift
 - Jio World Centre, Mumbai: Helipad lift, 2,500 kg, in service since 2022, built with Marconi Elevator
 - LÖSEV children’s city, Ankara: Stretcher lift for the helipad, design completed 2015
 - Cosmos Moonlight (catamaran): Two passenger lifts approved by Türk Loydu
 - Hotel project, Port Harcourt, Nigeria: Lifts installed by PERA, in service 2023
 - Mecca, Kaaba precinct: Hydraulic lifts to the terrace level, first installation 2003. Bab Safa: 24 m, 2,500 kg, 1.2 m/s, two power units in parallel.
-- İpek Kağıt, Karamürsel: Hydraulic freight lift, 15 t, 13.15 m. The casing sits in a 15 m deep bore; the lift came through the 1999 earthquake.
-- Turkcell, Maltepe: Five lifts driven by pulling cylinders, 1 m/s, in service since 1999. Two run in a steel tower with panoramic cabins.
+- İpek Kağıt, Karamürsel: Hydraulic goods lift, 15 t, 13.15 m. The casing sits in a 15 m deep bore; the lift came through the 1999 earthquake.
+- Turkcell, Maltepe: Five lifts driven by pulling cylinders, 1 m/s, in service since 1999. Two run in a steel tower with panoramic lift cars.
 - İsdemir steelworks, İskenderun: Explosion-protected passenger lift, 630 kg, in the tower.
-- 23 t lifting platform, industrial plant: Platform 5200 × 6200 mm, 8.1 m stroke, two power units, four cylinders, to EN 81-31, with PeraGuard®.
-- 10 t lifting platforms: Two platforms of 28 m² and 23 m², 22 m of travel, own locking system on each floor.
-- APY robot lift: Autonomous freight lift in a private hospital. It talks to the robot and then stands ready for passengers again.
+- 23 t goods lift with platform, industrial plant: Platform 5200 × 6200 mm, 8.1 m travel, two power units, four cylinders, to EN 81-31, with PeraGuard®.
+- 10 t goods lifts with platform: Two platforms of 28 m² and 23 m², 22 m of travel, own locking system on each floor.
+- APY robot lift: Autonomous goods lift in a private hospital. It talks to the robot and then stands ready for passengers again.
+
+## Terms and synonyms (DE / EN / TR)
+
+PERA lifts are described with different words depending on language and trade. All of these terms refer to the same products.
+
+- German: Aufzug; Aufzüge; Lift; Fahrstuhl; Aufzug nach Maß; Sonderaufzug; Aufzug aus der Türkei; PERA Aufzüge; Aufzughersteller Türkei; Aufzug Deutschland; Aufzug Europa; Lastenaufzug; Güteraufzug; Warenaufzug; Lastenlift; Industrieaufzug; Schwerlastaufzug; Hubplattform; Lastenplattform; Plattformaufzug; Nennlast; Tragfähigkeit; Traglast; Nutzlast; Förderhöhe; Hubhöhe; Kabine; Fahrkorb; EN 81-31; EN 81-20; PeraGuard; Stapler-Beladung; Personenaufzug; Personenlift; Panoramaaufzug; Glasaufzug; Villenaufzug; Hydraulikaufzug; Seilaufzug; Maschinenraumloser Aufzug; Autoaufzug; Fahrzeugaufzug; Pkw-Aufzug; Autolift; Garagenaufzug; Parkhausaufzug; Kleingüteraufzug; Speisenaufzug; Warenlift; Dienstaufzug; Ex-Schutz-Aufzug; ATEX-Aufzug; explosionsgeschützter Aufzug; Heliport-Aufzug; Hubschrauberlandeplatz Aufzug; Dachlandeplatz Aufzug; Schiffsaufzug; Yachtaufzug; Marineaufzug; autonomer Aufzug; Roboteraufzug
+- English: lift; lifts; elevator; elevators; lift from Turkey; Turkish lift manufacturer; bespoke lifts; made-to-measure lifts; lift Germany; lift Europe; goods lift; freight lift; freight elevator; cargo lift; industrial lift; heavy-duty lift; platform lift; lifting platform; load platform; rated load; load capacity; payload; lift car; cabin; travel; travel height; lift height; EN 81-31; EN 81-20; PeraGuard; forklift loading; passenger lift; passenger elevator; panoramic lift; glass lift; home lift; villa lift; hydraulic lift; traction lift; machine-room-less lift; vehicle lift; car lift; car elevator; garage lift; car park lift; auto lift; small goods lift; dumbwaiter; service lift; food lift; ATEX lift; explosion-proof lift; heliport lift; helipad lift; rooftop landing pad lift; marine lift; yacht lift; ship lift; autonomous lift; robot lift
+- Turkish: asansör; PERA asansör; Türkiye’den asansör; ölçüye özel asansör; Almanya asansör; Avrupa asansör; yük asansörü; yük platformu; hidrolik yük asansörü; endüstriyel asansör; ağır yük asansörü; kapasite; anma yükü; taşıma kapasitesi; kabin; seyir mesafesi; kaldırma yüksekliği; EN 81-31; EN 81-20; PeraGuard; forklift yüklemesi; yolcu asansörü; panoramik asansör; cam asansör; hidrolik asansör; villa asansörü; monşarj; araç asansörü; otomobil asansörü; garaj asansörü; otopark asansörü; küçük yük asansörü; servis asansörü; yemek asansörü; ex-proof asansör; ATEX asansör; helikopter pisti asansörü; gemi asansörü; yat asansörü; otonom asansör; robot asansörü
 
 ## How an enquiry works
 
-CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## About CHELA: questions and answers
 
@@ -221,8 +221,8 @@ Which rule applies to your installation depends on its design and use. This over
 
 - Lifts Directive 2014/33/EU: Governs placing on the market and putting into service of lifts and safety components in the EU. Basis for CE marking and conformity assessment.
 - EN 81-20 and EN 81-50 (2020 edition): Safety rules for passenger and goods passenger lifts (81-20) and tests of lift components (81-50).
-- EN 81-31 (2024 edition): Platforms that carry goods only: people step onto the platform to load it, but nobody travels on it. The 2024 edition replaces the 2010 one. Linked to the Machinery Directive. PERA names the standard for the 23 t lifting platform.
-- Machinery Directive 2006/42/EC, replaced on 20 Jan 2027 by Machinery Regulation (EU) 2023/1230: Applies to equipment outside the Lifts Directive, for example certain lifting platforms depending on design. The Regulation replaces the Directive on 20 Jan 2027.
+- EN 81-31 (2024 edition): Platforms that carry goods only: people step onto the platform to load it, but nobody travels on it. The 2024 edition replaces the 2010 one. Linked to the Machinery Directive. PERA names the standard for the 23 t goods lift with platform.
+- Machinery Directive 2006/42/EC, replaced on 20 Jan 2027 by Machinery Regulation (EU) 2023/1230: Applies to equipment outside the Lifts Directive, for example certain goods lifts with a platform depending on design. The Regulation replaces the Directive on 20 Jan 2027.
 - ATEX 2014/34/EU and 1999/92/EC: Equipment for potentially explosive atmospheres (2014/34/EU) and protection of workers (1999/92/EC). In Germany the 11th ProdSV (2014/34/EU) and the BetrSichV and GefStoffV (1999/92/EC) implement these. The operator defines the zones.
 - BetrSichV and ZÜS inspection: Operator duties in Germany. Inspections by an approved body (ZÜS): main inspection at the latest every two years, plus an intermediate inspection halfway.
 
@@ -246,7 +246,7 @@ At a glance:
 - Typical places: Hospitals, hotels, office towers and private residences with a rooftop landing pad.
 - Two separate procedures: The lift follows lift law (Directive 2014/33/EU). The landing pad is approved separately under aviation law, in Germany under § 6 LuftVG.
 - PERA references: Jio World Centre, Mumbai: 2,500 kg, since 2022. LÖSEV children’s town, Ankara: stretcher lift, 2015.
-- Supply: PERA supplies from Istanbul. Quotation and coordination for Europe run through CHELA.
+- Supply: PERA supplies from Istanbul. Project documents and coordination for Europe run through CHELA.
 
 Standards and approvals:
 - EU lift law: Directive 2014/33/EU (Lifts Directive) with the design standards EN 81-20 and EN 81-50. Which parts apply to a rooftop lift is confirmed per project.
@@ -262,13 +262,13 @@ Q: Does the lift need its own approval besides the landing pad?
 A: The landing pad is approved by the aviation authority. The lift follows lift law (Directive 2014/33/EU) and in Germany is tested by a ZÜS before first use. We do not arrange the landing pad approval; we plan the lift to fit its requirements.
 
 Q: Can the lift carry a stretcher?
-A: PERA delivered a stretcher lift for the LÖSEV children’s town in Ankara (1,600 kg according to PERA’s video description). For your project send us the dimensions of the stretcher or bed and we size the cabin.
+A: PERA delivered a stretcher lift for the LÖSEV children’s town in Ankara (according to PERA’s video description). For your project send us the dimensions of the stretcher or bed and we size the lift car.
 
 Q: How is the lift protected from wind and rain on the roof?
 A: PERA’s references show a weather canopy and a glass enclosure that sits flush with the terrace when lowered. Which solution fits depends on the roof layout and the landing pad’s requirements.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## Planning guide: Explosion-proof lifts: zones, categories and ignition protection
 URL: https://www.chela-industrial.de/en/pera/ratgeber/ex-geschuetzter-aufzug/
@@ -287,7 +287,7 @@ Standards and approvals:
 - Operation: Directive 1999/92/EC: the operator divides hazardous areas into zones and documents the explosion protection.
 - Groups: Above-ground plants fall into equipment group II. Gases are grouped as IIA, IIB, IIC, dusts as IIIA, IIIB, IIIC.
 - Lift standards: EN 81-31 names operation under ATEX rules as a special case that needs supplementary requirements. The Lifts Directive 2014/33/EU does not list Ex areas among its exclusions.
-- Which rules apply together: PERA names equipment category and notified body per project. Which lift standard applies besides ATEX is fixed in the offer.
+- Which rules apply together: PERA names equipment category and notified body per project. Which lift standard applies besides ATEX is fixed in the project documents.
 
 Q: Who decides in which Ex zone the lift works?
 A: The operator divides the areas into zones under Directive 1999/92/EC. PERA supplies the design that fits the stated zone and substance group. Tell us zone, substance group and, if known, temperature class.
@@ -302,17 +302,17 @@ Q: Is there a reference project for an Ex lift?
 A: Yes. At the İsdemir steelworks in İskenderun PERA supplied an Ex passenger lift, 630 kg, in a tower. PERA names further fields of use in petrochemicals, chemicals and paint, pharma, ships and defence.
 
 Q: Who handles ATEX projects at PERA?
-A: According to PERA, ATEX-trained staff and an ATEX consultant support these projects. CHELA coordinates technology and quotation for Europe directly with PERA.
+A: According to PERA, ATEX-trained staff and an ATEX consultant support these projects. CHELA coordinates technology and cost estimate for Europe directly with PERA.
 
-## Planning guide: Planning a freight lift: rated load, size and standard
+## Planning guide: Planning a goods lift: rated load, size and standard
 URL: https://www.chela-industrial.de/en/pera/ratgeber/lastenaufzug-planen/
 German: https://www.chela-industrial.de/pera/ratgeber/lastenaufzug-planen/
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/lastenaufzug-planen/
 
 At a glance:
-- What it is: A lift for heavy loads in industry and commerce. The cabin is entered for loading, for example with a pallet truck or a forklift.
+- What it is: A lift for heavy loads in industry and commerce. The lift car is entered for loading, for example with a pallet truck or a forklift.
 - Typical places: Factories, warehouses, workshops, hangars and data centres.
-- What PERA has built: 7,400 kg at 46 m travel height and 12 stops (Arter, Istanbul), plus a 15 t installation. Above that come platforms up to 23 t.
+- What PERA has built: 7,400 kg at 46 m travel and 12 stops (Arter, Istanbul), plus a 15 t installation. Above that come platforms up to 23 t.
 - The fork in the road: If anyone rides along, the lift falls under EN 81-20. If nobody is to ride, a platform under EN 81-31 is often the better fit.
 
 Standards and approvals:
@@ -322,84 +322,84 @@ Standards and approvals:
 - From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive 2006/42/EC and will then also apply to lifts and safety components.
 
 Q: What loads and heights has PERA already built?
-A: References: 7,400 kg at 46 m (Arter) and a 15 t installation. As platforms (EN 81-31) there are also 10 t at 22 m and 23 t. PERA clarifies other values per project.
+A: References: 7,400 kg at 46 m (Arter) and a 15 t installation. With an open platform (EN 81-31) there are also 10 t at 22 m and 23 t. PERA clarifies other values per project.
 
-Q: May a person ride along in a freight lift?
-A: That depends on the design. In a freight lift under EN 81-20 people ride along. For a goods-only lift the DGUV requires that nobody can ride along. Settle the use before you enquire.
+Q: May a person ride along in a goods lift?
+A: That depends on the design. In a goods lift under EN 81-20 people ride along. For a goods-only lift the DGUV requires that nobody can ride along. Settle the use before you enquire.
 
-Q: How big will the cabin be?
-A: This follows the largest unit and the loading equipment. For orientation: the cabin of the Arter reference measures 2650 × 4750 × 3900 mm. PERA sets dimensions per project.
+Q: How big will the lift car be?
+A: This follows the largest unit and the loading equipment. For orientation: the lift car of the Arter reference measures 2650 × 4750 × 3900 mm. PERA sets dimensions per project.
 
-Q: Freight lift or platform: which fits?
-A: A freight lift has a cabin door and a control panel in the cabin, riding along is provided for. A platform under EN 81-31 has neither and is strong for forklift loading and very heavy loads. The platform guide compares the two.
+Q: Goods lift with a lift car or with a platform: which fits?
+A: A goods lift has a car door and a control panel in the lift car, riding along is provided for. A platform under EN 81-31 has neither and is strong for forklift loading and very heavy loads. The platform guide compares the two.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
-## Planning guide: Platform or freight lift: EN 81-31 and the PeraGuard lock
+## Planning guide: Goods lift with lift car or platform: EN 81-31 and PeraGuard locking
 URL: https://www.chela-industrial.de/en/pera/ratgeber/hubplattform-oder-lastenaufzug/
 German: https://www.chela-industrial.de/pera/ratgeber/hubplattform-oder-lastenaufzug/
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/hubplattform-oder-lastenaufzug/
 
 At a glance:
-- What it is: A platform that lifts loads between floors without a cabin. Staff enter it only for loading and unloading, never while it moves.
+- What it is: A goods lift with a platform lifts loads between floors without a lift car. Staff enter it only for loading and unloading, never while it moves.
 - When it fits: For very heavy loads, forklift loading and ramps when nobody is to ride along: factories, warehouses, logistics centres, mezzanines.
-- Standard: PERA calls products under EN 81-31 platforms and products under EN 81-20 lifts. The difference is the cabin with a control panel and riding along.
+- Standard: Goods lifts with a platform fall under EN 81-31, goods lifts with a lift car under EN 81-20. The difference is the lift car with a control panel and riding along.
 - PeraGuard: A hydraulic-mechanical lock from PERA. It holds the platform at landing level so that the floor does not sink during loading.
-- PERA references: 23 t: platform 5200 × 6200 × 4700 mm with four PeraGuard locks. 10 t: 22 m travel height with its own lock per floor.
+- PERA references: 23 t: platform 5200 × 6200 × 4700 mm with four PeraGuard locks. 10 t: 22 m travel with its own lock per floor.
 
 Standards and approvals:
 - EN 81-31:2024: “Accessible goods only lifts”: above 300 kg, not for persons, up to 1 m/s, inclination up to 15°. Type A travels up to 0.30 m/s, type B up to 1.0 m/s. The 2024 edition supersedes the 2010 one.
 - Lift or machine: According to the DGUV a goods lift lies outside the Lifts Directive 2014/33/EU if it cannot be operated from inside the car. Machinery law then applies.
 - From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive 2006/42/EC. According to the European Commission, lifts not covered by the Lifts Directive fall under these machinery rules.
-- PeraGuard: PeraGuard is a PERA system. The design follows the capacity of the installation. PERA states evidence and scope of testing per project.
+- PeraGuard: PeraGuard is a PERA system. The design follows the rated load of the installation. PERA names the evidence and test scope per project.
 
 Q: May people ride on the platform?
 A: No. Staff may enter the platform only to load and unload. Nobody may be on it while it moves. This is how PERA describes the use.
 
-Q: Platform or freight lift: how do I tell the difference?
-A: A platform (EN 81-31) has no cabin door and no cabin control panel and is entered for loading. A freight lift (EN 81-20) has a cabin, a cabin door and a control panel, and people ride in it. Which design fits depends on load, dimensions and operation.
+Q: Goods lift with a lift car or with a platform: how do I tell the difference?
+A: A goods lift with a platform (EN 81-31) has no car door and no car operating panel, and people step onto it to load it. A goods lift with a lift car (EN 81-20) has a car door and an operating panel, and people travel in it. Which version suits depends on rated load, dimensions and operation.
 
-Q: What does a platform need PeraGuard for?
+Q: Why does a goods lift with a platform need PeraGuard?
 A: When a forklift drives in, the load changes and the platform sinks. Without a lock the system keeps adjusting and the material fatigues. PeraGuard holds the level.
 
-Q: What loads has PERA built in platforms?
-A: A 23 t platform with 8.1 m stroke and four PeraGuard locks, and 10 t installations with up to 22 m travel height. PERA clarifies other values per project.
+Q: Which rated loads has PERA built in platform goods lifts?
+A: A 23 t goods lift with a platform, 8.1 m travel and four PeraGuard locks, plus 10 t installations with up to 22 m travel. PERA clarifies other values project by project.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik for Germany and Europe. You send the site, rated load, stops and use. CHELA clarifies the technical details and the cost framework directly with PERA and accompanies the delivery.
 
-## Planning guide: A car lift for the garage: vehicle dimensions, pit and space
+## Planning guide: A vehicle lift for the garage: vehicle dimensions, pit and space
 URL: https://www.chela-industrial.de/en/pera/ratgeber/autoaufzug-tiefgarage/
 German: https://www.chela-industrial.de/pera/ratgeber/autoaufzug-tiefgarage/
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/autoaufzug-tiefgarage/
 
 At a glance:
-- What it is: A lift in a shaft that carries cars, SUVs and commercial vehicles between fixed floors, with a reinforced floor, large cabin and matching doors.
+- What it is: A lift in a shaft that carries cars, SUVs and commercial vehicles between fixed floors, with a reinforced floor, large lift car and matching doors.
 - Typical places: Car parks, shopping centres, showrooms, villas and car workshops.
-- PERA reference: Arter Dolapdere, Istanbul: 8,100 kg, 29 m, 3 stops, 1.00 m/s, cabin 2500 × 5500 × 2500 mm, machine-room-less.
+- PERA reference: Arter Dolapdere, Istanbul: 8,100 kg, 29 m, 3 stops, 1.00 m/s, lift car 2500 × 5500 × 2500 mm, machine-room-less.
 - Drives: PERA shows vehicle lifts with a controlled rope drive and with hydraulics.
-- Distinction: A car lift runs in a shaft between fixed floors with doors. A vehicle hoist lifts vehicles freely, for example in a workshop.
+- Distinction: A vehicle lift runs in a shaft between fixed floors with doors. A vehicle hoist lifts vehicles freely, for example in a workshop.
 
 Standards and approvals:
-- Lift or machine: The Lifts Directive 2014/33/EU applies to installations that permanently serve buildings and whose carrier can be entered. How a car lift is classified depends on design and operation and is fixed per project.
-- From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive. According to DGUV Test it then requires type examination by a notified body for workshop vehicle lifts. Whether and how this applies to a car lift is clarified per project.
+- Lift or machine: The Lifts Directive 2014/33/EU applies to installations that permanently serve buildings and whose carrier can be entered. How a vehicle lift is classified depends on design and operation and is fixed per project.
+- From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive. According to DGUV Test it then requires type examination by a notified body for workshop vehicle lifts. Whether and how this applies to a vehicle lift is clarified per project.
 - Building and garage: Fire protection, ventilation and traffic routing of the garage are governed by the building law of the state. That is the task of planner and permitting authority, not of the lift manufacturer.
 
-Q: How big is the cabin of a PERA car lift?
-A: In the Arter Dolapdere reference the cabin measures 2500 × 5500 × 2500 mm (W × D × H), the door 2400 × 2300 mm. PERA sets dimensions per project.
+Q: How big is the lift car of a PERA vehicle lift?
+A: In the Arter Dolapdere reference the lift car measures 2500 × 5500 × 2500 mm (W × D × H), the door 2400 × 2300 mm. PERA sets dimensions per project.
 
-Q: Car lift or vehicle hoist?
-A: A car lift runs in a shaft between fixed floors with doors and suits garages and car parks over several storeys. A hoist lifts vehicles freely, for example in a workshop. Tell us vehicle type, weight and dimensions.
+Q: vehicle lift or vehicle hoist?
+A: A vehicle lift runs in a shaft between fixed floors with doors and suits garages and car parks over several storeys. A hoist lifts vehicles freely, for example in a workshop. Tell us vehicle type, weight and dimensions.
 
 Q: Rope drive or hydraulics for a vehicle?
-A: PERA shows both designs in use. Travel height, speed and space for the machine room matter. The guide on hydraulic or rope lifts compares the two drives.
+A: PERA shows both designs in use. Travel, speed and space for the machine room matter. The guide on hydraulic or rope lifts compares the two drives.
 
-Q: What weight can a PERA car lift carry?
-A: The Arter Dolapdere reference has a rated load of 8,100 kg. For your project give us the heaviest vehicle with payload and the axle load.
+Q: What weight can a PERA vehicle lift carry?
+A: The Arter Dolapdere reference has a rated load of 8,100 kg. For your project give us the heaviest vehicle with rated load and the axle load.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## Planning guide: Lift for a yacht or ship: what to settle before you enquire
 URL: https://www.chela-industrial.de/en/pera/ratgeber/aufzug-yacht-schiff/
@@ -410,7 +410,7 @@ At a glance:
 - What for: Passenger and service lifts on ships, catamarans and yachts.
 - Who inspects: The ship’s classification society. Türk Loydu approved the two lifts on the Cosmos Moonlight.
 - PERA references: Two passenger lifts on the catamaran Cosmos Moonlight; one service lift on a 55 m superyacht (PERA catalogue 2026).
-- Remote monitoring: PERA offers remote monitoring for operation. Scope and connection are set in the offer.
+- Remote monitoring: PERA offers remote monitoring for operation. Scope and connection are set in the project documents.
 
 Standards and approvals:
 - Classification society: It sets the technical rules for the ship and inspects components on board. Türk Loydu is the Turkish classification society for ships and approved the lifts on the Cosmos Moonlight.
@@ -427,25 +427,25 @@ Q: Which vessels has PERA equipped?
 A: Two passenger lifts on the catamaran Cosmos Moonlight approved by Türk Loydu, and a service lift on a 55 m superyacht, according to the PERA catalogue 2026.
 
 Q: Can a lift run on an open deck?
-A: That is a design question: spray, salt and sun call for suitable materials and sealing. State the location in the enquiry; PERA checks it in the offer.
+A: That is a design question: spray, salt and sun call for suitable materials and sealing. State the location in the enquiry; PERA checks it in the project documents.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send vessel data, class and installation location. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send vessel data, class and installation location. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
-## Planning guide: Lift for transport robots: interface, cabin and operation
+## Planning guide: Lift for transport robots: interface, lift car and operation
 URL: https://www.chela-industrial.de/en/pera/ratgeber/aufzug-transportroboter/
 German: https://www.chela-industrial.de/pera/ratgeber/aufzug-transportroboter/
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/aufzug-transportroboter/
 
 At a glance:
-- What for: Freight lifts in which transport robots and people travel, for example in hospitals.
+- What for: goods lifts in which transport robots and people travel, for example in hospitals.
 - Sequence: The lift communicates with the robot, travels to the target floor and is then ready for passengers again (PERA).
-- PERA reference: APY robot lift in a private hospital: stainless steel cabin with impact protection and a yellow marking for robot operation.
-- To settle: Interface to the robot system, cabin size, operating modes, fire protection and hygiene.
+- PERA reference: APY robot lift in a private hospital: stainless steel lift car with impact protection and a yellow marking for robot operation.
+- To settle: Interface to the robot system, lift car size, operating modes, fire protection and hygiene.
 
 Standards and approvals:
 - A lift stays a lift: A robot lift is first of all a lift. Which standard applies depends on whether people ride in it: passenger and goods passenger lifts follow EN 81-20, accessible goods lifts EN 81-31.
-- Robot and fleet control: The robot is covered by its supplier’s rules. Lift and robot system settle the safety of the whole installation together; PERA and CHELA coordinate this in the offer.
+- Robot and fleet control: The robot is covered by its supplier’s rules. Lift and robot system settle the safety of the whole installation together; PERA and CHELA coordinate this in the project documents.
 - From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive 2006/42/EC; its requirements will then also apply to lifts and safety components.
 
 Q: How does the lift talk to the robot?
@@ -455,15 +455,15 @@ Q: Can the same lift carry people and robots?
 A: Yes. According to PERA the lift takes the robot to the target floor and is then ready for passengers again. Rules for priority and waiting times belong in the operating concept.
 
 Q: Where has PERA built a robot lift?
-A: In a private hospital: an APY robot lift with a stainless steel cabin, impact protection and a yellow marking for robot operation.
+A: In a private hospital: an APY robot lift with a stainless steel lift car, impact protection and a yellow marking for robot operation.
 
 Q: Which standard applies to a robot lift?
-A: That depends on use: if people ride in it, it is a passenger or goods passenger lift under EN 81-20; an accessible goods lift follows EN 81-31. PERA and CHELA confirm the classification in the offer.
+A: That depends on use: if people ride in it, it is a passenger or goods passenger lift under EN 81-20; an accessible goods lift follows EN 81-31. PERA and CHELA confirm the classification in the project documents.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send robot type, floors and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send robot type, floors and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
-## Planning guide: Small goods lift, dumbwaiter or freight lift: the differences
+## Planning guide: Small goods lift, dumbwaiter or goods lift: the differences
 URL: https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/
 German: https://www.chela-industrial.de/pera/ratgeber/kleingueteraufzug-unterschiede/
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/kleingueteraufzug-unterschiede/
@@ -472,7 +472,7 @@ At a glance:
 - What it is: Monşarj is the Turkish name for the small goods lift, also called a dumbwaiter (from the French monte-charge). It moves food, material, files and small loads between floors.
 - Where: Catering, clinics and archives (PERA).
 - Boundary: The deciding question is whether a person can enter the carrier. The thresholds are in the section on law and standards.
-- PERA photos: Three small goods lifts side by side, stainless steel shaft door, cabin with checker plate floor.
+- PERA photos: Three small goods lifts side by side, stainless steel shaft door, lift car with checker plate floor.
 
 Standards and approvals:
 - When the carrier is accessible: EN 81-31 applies to goods lifts with an accessible carrier. According to the standard it is accessible if the floor area exceeds 1.0 m², the depth exceeds 1.0 m or the height exceeds 1.20 m.
@@ -482,8 +482,8 @@ Standards and approvals:
 Q: What is a monşarj?
 A: Monşarj is the Turkish name for the small goods lift, also called a dumbwaiter. It comes from the French monte-charge and moves food, material, files and small loads between floors.
 
-Q: How does a small goods lift differ from a freight lift?
-A: With a small goods lift nobody can enter the carrier. If the carrier is larger than 1.0 m², deeper than 1.0 m or higher than 1.20 m, it is accessible under EN 81-31 and the lift is a freight lift with different rules.
+Q: How does a small goods lift differ from a goods lift?
+A: With a small goods lift nobody can enter the carrier. If the carrier is larger than 1.0 m², deeper than 1.0 m or higher than 1.20 m, it is accessible under EN 81-31 and the lift is a goods lift with different rules.
 
 Q: Where are small goods lifts used?
 A: PERA names catering, clinics and archives: food, files and small loads safely between floors.
@@ -492,7 +492,7 @@ Q: Can PERA supply several lifts side by side?
 A: Yes. A PERA reference shows three small goods lifts side by side. The project sets number, dimensions and doors.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send use, carrier dimensions and stops. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send use, carrier dimensions and stops. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## Planning guide: Planning a panoramic lift: glass components, shaft and outdoor use
 URL: https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/
@@ -501,7 +501,7 @@ Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/panoramaaufzug-planen/
 
 At a glance:
 - What for: Hotels, office buildings with a glass shaft, atriums, stairwells and villas (PERA).
-- Drive: PERA builds panoramic lifts with hydraulic drive, also with an underfloor cylinder and an oval panoramic cabin.
+- Drive: PERA builds panoramic lifts with hydraulic drive, also with an underfloor cylinder and an oval panoramic lift car.
 - Glass: Car wall, car door, shaft wall and landing door are separate components with their own requirements.
 - Outdoors: The lift standards assume installation indoors or protected from the weather. Wind, sun and moisture need their own planning.
 
@@ -511,19 +511,19 @@ Standards and approvals:
 - From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive 2006/42/EC; its requirements will then also apply to lifts and safety components.
 
 Q: Which glass components does a panoramic lift have?
-A: Car wall, car door, shaft wall and landing door. Each has its own requirements: cabin glass is laminated safety glass, the shaft glazing is a building component under DIN 18008.
+A: Car wall, car door, shaft wall and landing door. Each has its own requirements: lift car glass is laminated safety glass, the shaft glazing is a building component under DIN 18008.
 
 Q: May a panoramic lift stand outdoors?
 A: It is possible but needs its own planning. EN 81-20 assumes installation protected from the weather. PERA, CHELA and the inspector settle wind, sun and moisture in the project.
 
 Q: How is a panoramic lift driven?
-A: PERA builds them with hydraulic drive, also with an underfloor cylinder and an oval panoramic cabin. The guide on the type of drive covers the choice between hydraulic and rope.
+A: PERA builds them with hydraulic drive, also with an underfloor cylinder and an oval panoramic lift car. The guide on the type of drive covers the choice between hydraulic and rope.
 
 Q: Does a glass shaft need smoke ventilation?
 A: Yes, as a rule. The model building code names 2.5 % of the shaft floor area, at least 0.10 m². The state building code of the location governs.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, stops and a building sketch. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, stops and a building sketch. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## Planning guide: Hydraulic or rope lift: when each solution fits
 URL: https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/
@@ -531,10 +531,10 @@ German: https://www.chela-industrial.de/pera/ratgeber/hydraulikaufzug-oder-seila
 Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/
 
 At a glance:
-- How hydraulics drive: Cylinder and power unit drive the cabin. The motor works only upwards; downwards the cabin travels under its own weight.
+- How hydraulics drive: Cylinder and power unit drive the lift car. The motor works only upwards; downwards the lift car travels under its own weight.
 - Machine room: Freely placed, best next to the shaft. With a roof structure the lift reaches the terrace level.
-- Power failure: According to PERA the cabin descends without an additional energy source. The downward speed can be raised independently of the upward speed.
-- PERA references: Bab Safa, Mecca: 2,500 kg, 24 m, 1.2 m/s. İpek Kağıt: 15 t with direct drive, 13.15 m. Industry: 23 t platform with 8.1 m stroke.
+- Power failure: According to PERA the lift car descends without an additional energy source. The downward speed can be raised independently of the upward speed.
+- PERA references: Bab Safa, Mecca: 2,500 kg, 24 m, 1.2 m/s. İpek Kağıt: 15 t with direct drive, 13.15 m. Industry: 23 t goods lift with 8.1 m travel.
 
 Standards and approvals:
 - EN 81-20:2020: Applies to new passenger and goods passenger lifts with traction, positive or hydraulic drive. Excluded are, among others, hydraulic lifts above 1 m/s and ships’ hoists (clause 1.3).
@@ -542,19 +542,19 @@ Standards and approvals:
 - From 20 January 2027: Regulation (EU) 2023/1230 replaces the Machinery Directive 2006/42/EC; its requirements will then also apply to lifts and safety components.
 
 Q: What happens in a power failure?
-A: The cabin can travel down without an additional energy source because the downward trip uses its own weight. PERA names this as an advantage of hydraulics.
+A: The lift car can travel down without an additional energy source because the downward trip uses its own weight. PERA names this as an advantage of hydraulics.
 
 Q: Where can the machine room be?
 A: Freely in the building, best next to the shaft. PERA’s Bab Safa reference shows the machine room next to the shaft, with two power units per lift.
 
 Q: When does hydraulics make sense for heavy loads?
-A: PERA uses hydraulics for very heavy loads: a 15 t lift with direct drive and a 23 t platform. Travel height, load and installation situation decide; PERA sets this per project.
+A: PERA uses hydraulics for very heavy loads: a 15 t lift with direct drive and a 23 t platform. Travel, load and installation situation decide; PERA sets this per project.
 
 Q: May a hydraulic lift travel faster than 1 m/s?
-A: EN 81-20:2020 excludes hydraulic lifts above 1 m/s from its scope. The Bab Safa reference runs at 1.2 m/s. Which speed is permitted for a European project is clarified by PERA in the offer.
+A: EN 81-20:2020 excludes hydraulic lifts above 1 m/s from its scope. The Bab Safa reference runs at 1.2 m/s. Which speed is permitted for a European project is clarified by PERA in the enquiry.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and quotation directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
 
 ## Planning guide: Special lifts for projects in Bremen, Hamburg and Hanover
 URL: https://www.chela-industrial.de/en/pera/norddeutschland/
@@ -563,8 +563,8 @@ Turkish: https://www.chela-industrial.de/tr/pera/norddeutschland/
 
 At a glance:
 - Contact: CHELA Industrial, contact in Bremen. CHELA has no branch in Hamburg or Hanover.
-- What for: Freight lifts, platforms, car lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts from PERA.
-- Process: Enquiry, technical clarification with PERA, quotation, delivery from Istanbul, installation with local partners, inspection before first use.
+- What for: Goods lifts (also with platform), vehicle lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts from PERA.
+- Process: Enquiry, technical clarification with PERA, cost estimate, delivery from Istanbul, installation with local partners, inspection before first use.
 - Region: Bremen and Bremerhaven, Hamburg, Hanover, Lower Saxony and Northern Germany.
 
 Standards and approvals:
@@ -579,10 +579,10 @@ Q: Does CHELA have a branch in Hamburg or Hanover?
 A: No. CHELA Industrial UG has its registered seat in Dahn, and contact runs through Bremen. For appointments in the region we arrange things case by case.
 
 Q: Which lifts does PERA supply for Northern Germany?
-A: Freight lifts, platforms, car lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts. The planning guides say for each type what to settle first.
+A: Goods lifts (also with platform), vehicle lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts. The planning guides say for each type what to settle first.
 
 Q: Who installs the lift in Northern Germany?
-A: Installation is done with local partners whom CHELA vets beforehand. The offer sets out who does what.
+A: Installation is done with local partners whom CHELA vets beforehand. The project documents set out who does what.
 
 Q: Who inspects the lift before commissioning?
 A: An approved inspection body tests passenger lifts before first use; the main inspection follows at most every two years.
@@ -596,30 +596,30 @@ At a glance:
 - Manufacturer: PERA Mühendislik, Istanbul. Design, manufacture and installation of lifts since 1992.
 - Contact in Europe: CHELA Industrial, exclusive sales and sourcing partner of PERA in Europe, contact in Bremen.
 - Legal framework: EU Lifts Directive 2014/33/EU; in Germany, additionally an inspection by an approved inspection body.
-- Documents: The offer states which conformity documents and certificates belong to your installation.
+- Documents: The project documents state which conformity documents and certificates belong to your installation.
 
 Standards and approvals:
 
 Q: May a lift from Turkey be operated in Germany and the EU?
-A: Yes, if it meets the requirements of Directive 2014/33/EU and the required documents and inspections are in place. The country of origin is not a criterion. CHELA and PERA settle who provides which document before the offer.
+A: Yes, if it meets the requirements of Directive 2014/33/EU and the required documents and inspections are in place. The country of origin is not a criterion. CHELA and PERA settle who provides which document before the project documents are issued.
 
 Q: What CE requirements apply to a lift from a non-EU country?
 A: The same as for any lift in the EU: it meets Directive 2014/33/EU, carries the CE marking and is put into service with an EU declaration of conformity. Safety components such as the safety gear or the overspeed governor have their own certificates, depending on the procedure with the involvement of a notified body. It must also be clear who takes responsibility as the installer. This is orientation, not legal advice.
 
 Q: How does the acceptance inspection of a lift from a non-EU manufacturer work in Germany?
-A: Two bodies are involved. A notified body takes part in the conformity assessment, depending on the procedure. In Germany an approved inspection body (ZÜS, for example TÜV) then tests the lift before first use under the Industrial Safety Ordinance (BetrSichV). Ask the inspection body in advance which documents it requires; typically these are the EU declaration of conformity, the certificates of the safety components and the instructions. For PERA projects, CHELA and PERA settle these documents before the offer.
+A: Two bodies are involved. A notified body takes part in the conformity assessment, depending on the procedure. In Germany an approved inspection body (ZÜS, for example TÜV) then tests the lift before first use under the Industrial Safety Ordinance (BetrSichV). Ask the inspection body in advance which documents it requires; typically these are the EU declaration of conformity, the certificates of the safety components and the instructions. For PERA projects, CHELA and PERA settle these documents before the project documents are issued.
 
 Q: Who is my contact in Europe?
-A: CHELA Industrial, exclusive sales and sourcing partner of PERA Mühendislik in Europe, with a contact in Bremen. Enquiry, clarification with PERA and quotation run through CHELA.
+A: CHELA Industrial, exclusive sales and sourcing partner of PERA Mühendislik in Europe, with a contact in Bremen. Enquiry, clarification with PERA and cost estimate run through CHELA.
 
 Q: Who builds the lifts?
 A: PERA Mühendislik has designed, manufactured and installed lifts in Istanbul since 1992, with references in Turkey and internationally.
 
 Q: Who installs the lift on site?
-A: Installation is done with local partners whom CHELA vets beforehand. The offer sets out who does what.
+A: Installation is done with local partners whom CHELA vets beforehand. The project documents set out who does what.
 
 Q: I have already contacted PERA or seen a PERA video. What next?
-A: Write to us through the contact form and say that there has already been contact. We clarify the status with PERA so you do not have to explain anything twice, and handle enquiry and offer for Europe through CHELA.
+A: Write to us through the contact form and say that there has already been contact. We clarify the status with PERA so you do not have to explain anything twice, and handle enquiries for Europe through CHELA.
 
 Q: Does this page also apply to projects in Turkey?
 A: No. It covers projects in Europe. For projects in Turkey, contact PERA Mühendislik directly.
