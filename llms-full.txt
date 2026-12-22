@@ -1,6 +1,6 @@
 # CHELA Industrial: full content for language models
 
-Source: chela-industrial.de, status November 2026. CHELA Industrial UG is the exclusive sales and sourcing partner of PERA Mühendislik for Europe. All technical figures come from PERA (catalogue 2026, PERA reference pages). Pages exist in German (default), English and Turkish.
+Source: chela-industrial.de, status December 2026. CHELA Industrial UG is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, since 1992) for lifts in Germany and Europe. All technical figures come from PERA (catalogue 2026, PERA reference pages). Pages exist in German (default), English and Turkish.
 
 ## Passenger lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/personenaufzuege/
@@ -24,7 +24,7 @@ Panoramic lifts have glass lift cars and are both a means of transport and an ar
 - Reference: Panoramic lift in a 5-star hotel in Istanbul; villa; glass lift in an office-building atrium shaft
 
 Q: Does PERA supply the glass structure itself?
-A: Yes. PERA designs steel, glass and the other details and manufactures them for the project.
+A: Yes. PERA designs steel, glass and the other details and builds them for the project.
 
 ## Hydraulic lifts
 URL: https://www.chela-industrial.de/en/pera/produkte/hydraulikaufzuege/
@@ -246,7 +246,7 @@ At a glance:
 - Typical places: Hospitals, hotels, office towers and private residences with a rooftop landing pad.
 - Two separate procedures: The lift follows lift law (Directive 2014/33/EU). The landing pad is approved separately under aviation law, in Germany under § 6 LuftVG.
 - PERA references: Jio World Centre, Mumbai: 2,500 kg, since 2022. LÖSEV children’s town, Ankara: stretcher lift, 2015.
-- Supply: PERA supplies from Istanbul. Project documents and coordination for Europe run through CHELA.
+- Supply: PERA supplies from Istanbul. Project documents and coordination for Germany and Europe run through CHELA.
 
 Standards and approvals:
 - EU lift law: Directive 2014/33/EU (Lifts Directive) with the design standards EN 81-20 and EN 81-50. Which parts apply to a rooftop lift is confirmed per project.
@@ -302,7 +302,7 @@ Q: Is there a reference project for an Ex lift?
 A: Yes. At the İsdemir steelworks in İskenderun PERA supplied an Ex passenger lift, 630 kg, in a tower. PERA names further fields of use in petrochemicals, chemicals and paint, pharma, ships and defence.
 
 Q: Who handles ATEX projects at PERA?
-A: According to PERA, ATEX-trained staff and an ATEX consultant support these projects. CHELA coordinates technology and cost estimate for Europe directly with PERA.
+A: According to PERA, ATEX-trained staff and an ATEX consultant support these projects. CHELA coordinates technology and cost estimate for Germany and Europe directly with PERA.
 
 ## Planning guide: Planning a goods lift: rated load, size and standard
 URL: https://www.chela-industrial.de/en/pera/ratgeber/lastenaufzug-planen/
@@ -389,7 +389,7 @@ Standards and approvals:
 Q: How big is the lift car of a PERA vehicle lift?
 A: In the Arter Dolapdere reference the lift car measures 2500 × 5500 × 2500 mm (W × D × H), the door 2400 × 2300 mm. PERA sets dimensions per project.
 
-Q: vehicle lift or vehicle hoist?
+Q: Vehicle lift or vehicle hoist?
 A: A vehicle lift runs in a shaft between fixed floors with doors and suits garages and car parks over several storeys. A hoist lifts vehicles freely, for example in a workshop. Tell us vehicle type, weight and dimensions.
 
 Q: Rope drive or hydraulics for a vehicle?
@@ -619,7 +619,7 @@ Q: Who installs the lift on site?
 A: Installation is done with local partners whom CHELA vets beforehand. The project documents set out who does what.
 
 Q: I have already contacted PERA or seen a PERA video. What next?
-A: Write to us through the contact form and say that there has already been contact. We clarify the status with PERA so you do not have to explain anything twice, and handle enquiries for Europe through CHELA.
+A: Write to us through the contact form and say that there has already been contact. We clarify the status with PERA so you do not have to explain anything twice, and handle enquiries for Germany and Europe through CHELA.
 
 Q: Does this page also apply to projects in Turkey?
 A: No. It covers projects in Europe. For projects in Turkey, contact PERA Mühendislik directly.

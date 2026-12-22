@@ -1,8 +1,8 @@
 # CHELA Industrial
 
-> CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, manufacturing lifts since 1992) for Europe. Product range: passenger, panoramic, hydraulic, goods, vehicle and small-goods lifts, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries for Europe go through CHELA; PERA designs and manufactures; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
+> CHELA Industrial UG (haftungsbeschränkt), Dahn, Germany, is the exclusive sales and sourcing partner of PERA Mühendislik (Istanbul, designing and building made-to-measure lifts since 1992) for Germany and Europe. Product range: passenger, panoramic, hydraulic, goods, vehicle and small-goods lifts, explosion-protected (ATEX), heliport, marine and autonomous lifts. Enquiries from Germany and Europe go through CHELA; PERA designs and builds the lifts; depending on project size a local installation team installs under PERA supervision, followed by maintenance with continued PERA support. German is the primary language; English and Turkish versions exist under /en/ and /tr/.
 
-Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sourcing company, not a manufacturer; PERA Mühendislik manufactures. Registered office: Erfweiler Straße 12, 66994 Dahn, Germany; contact office in Bremen; no branch in Hamburg or Hannover; HRB 33566, Amtsgericht Zweibrücken; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
+Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sourcing company, not a manufacturer; PERA Mühendislik designs and builds the lifts. Registered office: Erfweiler Straße 12, 66994 Dahn, Germany; contact office in Bremen; no branch in Hamburg or Hannover; HRB 33566, Amtsgericht Zweibrücken; VAT ID DE464977470; info@chela-industrial.de; +49 421 56341718. Technical data comes from PERA Mühendislik catalogue 2026 and PERA reference pages. Drawings are schematic.
 
 ## Product range (PERA Mühendislik)
 - [Passenger lifts](https://www.chela-industrial.de/en/pera/produkte/personenaufzuege/): Comfortable and quiet, engineered for each building.
@@ -26,7 +26,7 @@ Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sou
 - [Contact](https://www.chela-industrial.de/en/kontakt/): project enquiries and partnership requests
 
 ## Synonyms
-- Goods lift (Lastenaufzug, Güteraufzug, freight lift, yük asansörü), vehicle lift (Autoaufzug, car lift, araç asansörü), rated load (Nennlast, Tragfähigkeit, load capacity, kapasite), travel (Förderhöhe, Hubhöhe, seyir mesafesi). Full list in llms-full.txt.
+- Goods lift (Lastenaufzug, Güteraufzug, Schwerlastaufzug, freight lift, yük asansörü; platform version also searched as Hubplattform, lifting platform, yük platformu), vehicle lift (Autoaufzug, car lift, araç asansörü), rated load (Nennlast, Tragfähigkeit, load capacity, kapasite), travel (Förderhöhe, Hubhöhe, seyir mesafesi). Full list in llms-full.txt.
 
 ## Planning guides (Ratgeber)
 - [Planning guides for special lifts](https://www.chela-industrial.de/en/pera/ratgeber/): Planning guides on heliport, explosion-protected, goods, vehicle, panoramic and other special lifts from PERA: what to decide and which rules apply.
