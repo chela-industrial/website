@@ -19,7 +19,7 @@ Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sou
 
 ## Company and projects
 - [PERA range overview](https://www.chela-industrial.de/en/pera/produkte/): all eleven product lines with a selector and glossary
-- [References](https://www.chela-industrial.de/en/pera/projekte/): twelve PERA references
+- [References](https://www.chela-industrial.de/en/pera/projekte/): PERA references by sector, lift type and client
 - [Engineering drawings](https://www.chela-industrial.de/en/pera/technik/): five schematic sheets with published data
 - [Retrofit and funding](https://www.chela-industrial.de/en/pera/nachruestung/): installing a lift in an existing building, KfW 159 funding
 - [About CHELA](https://www.chela-industrial.de/en/ueber-chela/): roles, working method, company facts
@@ -40,7 +40,7 @@ Facts for citation: CHELA Industrial UG (haftungsbeschränkt) is a sales and sou
 - [Small goods lift, dumbwaiter or goods lift: the differences](https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/): How small goods, dumbwaiter, goods and passenger lifts differ and which rules apply to a small goods lift.
 - [Planning a panoramic lift: glass components, shaft and outdoor use](https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/): Which glass components a panoramic lift has, what the shaft requires and what to settle outdoors.
 - [Hydraulic or rope lift: when each solution fits](https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/): How drive, machine room, power failure and standard differ between hydraulic and rope lifts, with PERA references.
-- [Special lifts for projects in Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Contact in Bremen for PERA special lifts in Northern Germany: process, legal framework, suitable product lines.
+- [Made-to-measure lifts for Bremen, Hamburg and Hanover](https://www.chela-industrial.de/en/pera/norddeutschland/): Made-to-measure passenger, vehicle and goods lifts for Bremen, Hamburg and Hanover, with a contact in Bremen.
 - [A lift from Turkey: what applies in Europe](https://www.chela-industrial.de/en/pera/aufzug-aus-der-tuerkei/): What planners and operators should check when the lift comes from PERA in Istanbul: CE marking, declaration of conformity, installation, inspection, contact.
 
 ## Optional

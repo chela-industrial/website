@@ -268,7 +268,7 @@ Q: How is the lift protected from wind and rain on the roof?
 A: PERA’s references show a weather canopy and a glass enclosure that sits flush with the terrace when lowered. Which solution fits depends on the roof layout and the landing pad’s requirements.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send location, rated load, stops and use. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Explosion-proof lifts: zones, categories and ignition protection
 URL: https://www.chela-industrial.de/en/pera/ratgeber/ex-geschuetzter-aufzug/
@@ -278,7 +278,7 @@ Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/ex-geschuetzter-aufzug
 At a glance:
 - What it is: A lift whose motor, brake, control, door contacts, push buttons, displays and lighting are built in certified Ex design, matched to the zone.
 - Who defines the zone: The operator divides the areas into zones (Directive 1999/92/EC). PERA supplies the design that matches the stated zone and substance group.
-- Loads: PERA references range from 200 to 4,000 kg.
+- Rated load: PERA references range from 200 to 4,000 kg.
 - Typical industries: Petrochemicals, chemicals and paint, pharma, steel industry, ships and defence.
 - PERA reference: İsdemir steelworks, İskenderun: Ex passenger lift, 630 kg, in a tower.
 
@@ -334,7 +334,7 @@ Q: Goods lift with a lift car or with a platform: which fits?
 A: A goods lift has a car door and a control panel in the lift car, riding along is provided for. A platform under EN 81-31 has neither and is strong for forklift loading and very heavy loads. The platform guide compares the two.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send location, rated load, stops and use. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Goods lift with lift car or platform: EN 81-31 and PeraGuard locking
 URL: https://www.chela-industrial.de/en/pera/ratgeber/hubplattform-oder-lastenaufzug/
@@ -367,7 +367,7 @@ Q: Which rated loads has PERA built in platform goods lifts?
 A: A 23 t goods lift with a platform, 8.1 m travel and four PeraGuard locks, plus 10 t installations with up to 22 m travel. PERA clarifies other values project by project.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik for Germany and Europe. You send the site, rated load, stops and use. CHELA clarifies the technical details and the cost framework directly with PERA and accompanies the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send the site, rated load, stops and use. CHELA clarifies the technical details and the cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: A vehicle lift for the garage: vehicle dimensions, pit and space
 URL: https://www.chela-industrial.de/en/pera/ratgeber/autoaufzug-tiefgarage/
@@ -396,10 +396,10 @@ Q: Rope drive or hydraulics for a vehicle?
 A: PERA shows both designs in use. Travel, speed and space for the machine room matter. The guide on hydraulic or rope lifts compares the two drives.
 
 Q: What weight can a PERA vehicle lift carry?
-A: The Arter Dolapdere reference has a rated load of 8,100 kg. For your project give us the heaviest vehicle with rated load and the axle load.
+A: The Arter Dolapdere reference has a rated load of 8,100 kg. For your project give us the gross weight of the heaviest vehicle and its axle load.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send location, rated load, stops and use. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Lift for a yacht or ship: what to settle before you enquire
 URL: https://www.chela-industrial.de/en/pera/ratgeber/aufzug-yacht-schiff/
@@ -409,7 +409,7 @@ Turkish: https://www.chela-industrial.de/tr/pera/ratgeber/aufzug-yacht-schiff/
 At a glance:
 - What for: Passenger and service lifts on ships, catamarans and yachts.
 - Who inspects: The ship’s classification society. Türk Loydu approved the two lifts on the Cosmos Moonlight.
-- PERA references: Two passenger lifts on the catamaran Cosmos Moonlight; one service lift on a 55 m superyacht (PERA catalogue 2026).
+- PERA references: Passenger lifts on the catamaran Cosmos Moonlight; one service lift on a 55 m superyacht (PERA catalogue 2026).
 - Remote monitoring: PERA offers remote monitoring for operation. Scope and connection are set in the project documents.
 
 Standards and approvals:
@@ -424,13 +424,13 @@ Q: Does EN 81-20 apply on ships?
 A: No. EN 81-20:2020 excludes ships’ hoists from its scope (clause 1.3). On board the classification society’s rules apply.
 
 Q: Which vessels has PERA equipped?
-A: Two passenger lifts on the catamaran Cosmos Moonlight approved by Türk Loydu, and a service lift on a 55 m superyacht, according to the PERA catalogue 2026.
+A: Passenger lifts on the catamaran Cosmos Moonlight approved by Türk Loydu, and a service lift on a 55 m superyacht, according to the PERA catalogue 2026.
 
 Q: Can a lift run on an open deck?
 A: That is a design question: spray, salt and sun call for suitable materials and sealing. State the location in the enquiry; PERA checks it in the project documents.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send vessel data, class and installation location. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send vessel data, class and installation location. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Lift for transport robots: interface, lift car and operation
 URL: https://www.chela-industrial.de/en/pera/ratgeber/aufzug-transportroboter/
@@ -461,7 +461,7 @@ Q: Which standard applies to a robot lift?
 A: That depends on use: if people ride in it, it is a passenger or goods passenger lift under EN 81-20; an accessible goods lift follows EN 81-31. PERA and CHELA confirm the classification in the project documents.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send robot type, floors and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send robot type, floors and use. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Small goods lift, dumbwaiter or goods lift: the differences
 URL: https://www.chela-industrial.de/en/pera/ratgeber/kleingueteraufzug-unterschiede/
@@ -472,7 +472,7 @@ At a glance:
 - What it is: Monşarj is the Turkish name for the small goods lift, also called a dumbwaiter (from the French monte-charge). It moves food, material, files and small loads between floors.
 - Where: Catering, clinics and archives (PERA).
 - Boundary: The deciding question is whether a person can enter the carrier. The thresholds are in the section on law and standards.
-- PERA photos: Three small goods lifts side by side, stainless steel shaft door, lift car with checker plate floor.
+- PERA photos: Small-goods lifts side by side, stainless steel shaft door, lift car with chequer-plate floor.
 
 Standards and approvals:
 - When the carrier is accessible: EN 81-31 applies to goods lifts with an accessible carrier. According to the standard it is accessible if the floor area exceeds 1.0 m², the depth exceeds 1.0 m or the height exceeds 1.20 m.
@@ -489,10 +489,10 @@ Q: Where are small goods lifts used?
 A: PERA names catering, clinics and archives: food, files and small loads safely between floors.
 
 Q: Can PERA supply several lifts side by side?
-A: Yes. A PERA reference shows three small goods lifts side by side. The project sets number, dimensions and doors.
+A: Yes. A PERA reference shows small-goods lifts side by side. The project sets number, dimensions and doors.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send use, carrier dimensions and stops. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send use, carrier dimensions and stops. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Planning a panoramic lift: glass components, shaft and outdoor use
 URL: https://www.chela-industrial.de/en/pera/ratgeber/panoramaaufzug-planen/
@@ -523,7 +523,7 @@ Q: Does a glass shaft need smoke ventilation?
 A: Yes, as a rule. The model building code names 2.5 % of the shaft floor area, at least 0.10 m². The state building code of the location governs.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, stops and a building sketch. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send location, stops and a building sketch. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
 ## Planning guide: Hydraulic or rope lift: when each solution fits
 URL: https://www.chela-industrial.de/en/pera/ratgeber/hydraulikaufzug-oder-seilaufzug/
@@ -554,16 +554,16 @@ Q: May a hydraulic lift travel faster than 1 m/s?
 A: EN 81-20:2020 excludes hydraulic lifts above 1 m/s from its scope. The Bab Safa reference runs at 1.2 m/s. Which speed is permitted for a European project is clarified by PERA in the enquiry.
 
 Q: How does an enquiry through CHELA work?
-A: CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe. You send location, load, stops and use. CHELA clarifies the technical details and cost framework directly with PERA and follows the delivery.
+A: CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe. You send location, rated load, stops and use. CHELA clarifies the technical details and cost estimate directly with PERA and follows the project through to delivery.
 
-## Planning guide: Special lifts for projects in Bremen, Hamburg and Hanover
+## Planning guide: Made-to-measure lifts for Bremen, Hamburg and Hanover
 URL: https://www.chela-industrial.de/en/pera/norddeutschland/
 German: https://www.chela-industrial.de/pera/norddeutschland/
 Turkish: https://www.chela-industrial.de/tr/pera/norddeutschland/
 
 At a glance:
-- Contact: CHELA Industrial, contact in Bremen. CHELA has no branch in Hamburg or Hanover.
-- What for: Goods lifts (also with platform), vehicle lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts from PERA.
+- Contact: CHELA Industrial, contact in Bremen.
+- What for: Passenger, panoramic, vehicle, small goods and goods lifts (also with platform), plus Ex-protected, hydraulic, marine and heliport lifts from PERA.
 - Process: Enquiry, technical clarification with PERA, cost estimate, delivery from Istanbul, installation with local partners, inspection before first use.
 - Region: Bremen and Bremerhaven, Hamburg, Hanover, Lower Saxony and Northern Germany.
 
@@ -572,14 +572,17 @@ Standards and approvals:
 - Inspection in Germany: Passenger lifts are subject to monitoring: a test before first use, a main inspection at most every two years, by an approved inspection body.
 - Lift and machinery law: Lifts follow EN 81-20 or EN 81-31, depending on the type. From 20 January 2027 Regulation (EU) 2023/1230 applies in place of the Machinery Directive.
 
-Q: Does CHELA handle projects in Bremen, Hamburg and Hanover?
-A: Yes. CHELA Industrial is the exclusive sales partner of PERA Mühendislik in Europe and your contact in Germany, with a contact in Bremen. Projects in Northern Germany follow the same process as anywhere in Europe.
+Q: Which passenger lifts does PERA supply for residential and office buildings?
+A: PERA designs and builds made-to-measure passenger and panoramic lifts, for new buildings and as retrofits. Stops, rated load and lift car finish follow the building.
 
-Q: Does CHELA have a branch in Hamburg or Hanover?
-A: No. CHELA Industrial UG has its registered seat in Dahn, and contact runs through Bremen. For appointments in the region we arrange things case by case.
+Q: Does CHELA handle projects in Bremen, Hamburg and Hanover?
+A: Yes. CHELA Industrial is the exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe, with a contact in Bremen. Projects in Northern Germany follow the same process as everywhere else.
+
+Q: Where is CHELA based?
+A: CHELA Industrial UG has its registered seat in Dahn, and contact runs through Bremen. Appointments in Hamburg, Hanover and the region are arranged per project.
 
 Q: Which lifts does PERA supply for Northern Germany?
-A: Goods lifts (also with platform), vehicle lifts, and Ex-protected, panoramic, hydraulic, marine and heliport lifts. The planning guides say for each type what to settle first.
+A: Passenger, panoramic, vehicle, small goods and goods lifts (also with platform), plus Ex-protected, hydraulic, marine and heliport lifts. The planning guides say what to settle first.
 
 Q: Who installs the lift in Northern Germany?
 A: Installation is done with local partners whom CHELA vets beforehand. The project documents set out who does what.
@@ -594,7 +597,7 @@ Turkish: https://www.chela-industrial.de/tr/pera/aufzug-aus-der-tuerkei/
 
 At a glance:
 - Manufacturer: PERA Mühendislik, Istanbul. Design, manufacture and installation of lifts since 1992.
-- Contact in Europe: CHELA Industrial, exclusive sales and sourcing partner of PERA in Europe, contact in Bremen.
+- Contact in Europe: CHELA Industrial, exclusive sales and sourcing partner of PERA for Germany and Europe, contact in Bremen.
 - Legal framework: EU Lifts Directive 2014/33/EU; in Germany, additionally an inspection by an approved inspection body.
 - Documents: The project documents state which conformity documents and certificates belong to your installation.
 
@@ -610,7 +613,7 @@ Q: How does the acceptance inspection of a lift from a non-EU manufacturer work 
 A: Two bodies are involved. A notified body takes part in the conformity assessment, depending on the procedure. In Germany an approved inspection body (ZÜS, for example TÜV) then tests the lift before first use under the Industrial Safety Ordinance (BetrSichV). Ask the inspection body in advance which documents it requires; typically these are the EU declaration of conformity, the certificates of the safety components and the instructions. For PERA projects, CHELA and PERA settle these documents before the project documents are issued.
 
 Q: Who is my contact in Europe?
-A: CHELA Industrial, exclusive sales and sourcing partner of PERA Mühendislik in Europe, with a contact in Bremen. Enquiry, clarification with PERA and cost estimate run through CHELA.
+A: CHELA Industrial, exclusive sales and sourcing partner of PERA Mühendislik for Germany and Europe, with a contact in Bremen. Enquiry, clarification with PERA and cost estimate run through CHELA.
 
 Q: Who builds the lifts?
 A: PERA Mühendislik has designed, manufactured and installed lifts in Istanbul since 1992, with references in Turkey and internationally.
